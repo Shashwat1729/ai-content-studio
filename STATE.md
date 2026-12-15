@@ -14,4 +14,4 @@ Standing /goal: polish until a real 9/10. **Not reached: independent scores are 
 - Video 2 (finger wrinkles) and video 3 (pressure cooker): rendered, `in_progress` (both fail visual_quality and
   hook_and_story). Video 1 superseded. No video is completed.
 - Scores: video 3 cut 2 got 5.5-7 on every axis (scores.md); video 2 is still at 5-6. Primitives plateau around 6. Next step is a capability test, not another topic.
-- Git repo: see CHANGELOG for whether the private repo `ai-content-studio` has been pushed.
+- Git repo: pushed to the private repo `ai-content-studio` (Shashwat1729).
