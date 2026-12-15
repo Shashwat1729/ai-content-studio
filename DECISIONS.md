@@ -39,3 +39,9 @@ ones. Default: Pratham, because it runs offline and renders identically every ti
 rendering. Switching is one line (`voice.hi.name` = `hi-IN-MadhurNeural`). English stays Kokoro `am_michael`.
 The user lifted the earlier "no new engines" answer, so `edge-tts` and `piper-tts` are now in requirements.txt and the
 Piper models (about 63 MB each, hash-checked) in scripts/setup.sh. All free, no accounts, no API keys.
+
+## 2026-12-15: strategy from the study
+Adopted: a set behind every subject, four formats with mechanism the majority, 30-40 s, titles of at most 8 words with one
+emoji and a separate search phrase, Hindi and English as separate uploads, three fixed daily slots to be tested.
+Rejected: copying the reference's empty descriptions (it is established; a new channel is not), mixing Hindi and English in
+one title, multi-audio-track upload (needs advanced-feature access and a pipeline change; noted as a later option).

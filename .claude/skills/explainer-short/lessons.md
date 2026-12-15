@@ -40,3 +40,11 @@
 ## Tried, not yet proven
 - Shots spanning several lines on one object: cut 2 did not score higher on pacing or visuals than cut 1.
 - Parts cut off a body (loose fingers) read as placeholders, however they are extended.
+
+## A place behind the subject (proven 2026-12-15, pressure cooker)
+**Failed:** the cooker floated in a blue gradient; critic: "no kitchen", visuals 6.5, subject 6. **Fixed:** `blender/lib/sets.py`
+`kitchen()` (counter, tiled wall, shelf, hanging tools) plus `studio.look(..., fstop=6)`. Critic on the next cut: visuals 7,
+subject 7, text 7.5, metadata 7.5. **Apply:** every video gets a set; tile textures on a wall box need the mapping turned
+into the wall's plane (a flat colour means the pattern is in the wrong plane).
+**Side effect to remember:** depth of field blurs anything attached to the camera. Put HUD items on an object moved each frame
+to 0.93 x the focus distance, or the readout becomes a smear (critic: "unreadable 9-27 s").

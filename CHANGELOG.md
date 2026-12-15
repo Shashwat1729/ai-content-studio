@@ -27,3 +27,9 @@
   plume over the open pot, varied dal, cone flames. Critic: 5.5-7 on all axes (was 5-6).
 - Hindi voice: Piper `pratham` (user's pick). `voice.py` supports Kokoro, Piper and edge-tts; setup.sh downloads and
   hash-checks the Piper voices. Piper models are cached per run. README written.
+- Zack D. Films deep study (192 titles, 90 Shorts' metadata, frame studies) and the audience/SEO strategy; new
+  `pipeline/seo.py` (title shape, search phrase, hashtags, language signal) enforced in validate.py as `hi_seo` / `en_seo`.
+- `blender/lib/sets.py` kitchen set with depth of field; applied to video 3. HUD placed at the focus distance.
+- Video 3 third/fourth cut: held-open hook, lid on cue, readout reaches 120 with a pop, second angle in 5-11 s.
+  Video 2: question hook, 35 s, Piper voice, search-phrase metadata.
+- Repo description and topics set (private).

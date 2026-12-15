@@ -5,7 +5,7 @@ import random
 import bpy
 from mathutils import Vector
 
-from lib import materials, props, studio
+from lib import materials, props, sets, studio
 from lib.studio import add, clamp, drift, mix, ramp
 
 R = 0.105  # inner radius of the pot, metres
@@ -64,6 +64,8 @@ def build(timeline):
     at = lambda i, k: start[i] + (start[i + 1] - start[i]) * k  # the moment a fraction k into line i
     m = materials_set()
 
+    sets.kitchen(top=-0.040)  # a place to be: counter, tiled wall, shelf, hanging tools
+
     # ---- the cooker ----
     pot = props.Section("pot", [(R, 0), (R + 0.010, 0.012), (R + 0.015, 0.045), (R + 0.012, 0.095),
                                 (R + 0.006, RIM - 0.010), (R + 0.014, RIM), (R, RIM), (R, FLOOR)],
@@ -112,11 +114,14 @@ def build(timeline):
     clog = props.ball("clog", 0.0085, m["dal"])
     clog.scale = (1, 1, 0.5)
     # readout and pressure bar ride on the camera, close in front of it, so nothing in the scene can cover them
-    DEPTH, BAR, BAR_H, BAR_Y = 0.12, 0.014, 0.0011, 0.0185
-    number = readout(m["text"], (0, 0.0225, -DEPTH), 0.0044)
-    number.parent, number.rotation_euler = bpy.context.scene.camera, (0, 0, 0)
+    # They sit on a `hud` that is moved each frame to just inside the focal plane, so depth of field cannot blur them.
+    DEPTH, BAR, BAR_H, BAR_Y = 0.12, 0.016, 0.0012, 0.0190
+    hud = add(bpy.data.objects.new("hud", None))
+    hud.parent = bpy.context.scene.camera
+    number = readout(m["text"], (0, 0.0225, -DEPTH), 0.0058)
+    number.parent, number.rotation_euler = hud, (0, 0, 0)
     bar_frame, bar_fill = (props.box(name, (0, BAR_Y, -DEPTH), (BAR + 0.0012, BAR_H + 0.0012, 0.0002) if name == "bar_frame"
-                                     else (0.0001, BAR_H * 0.7, 0.0002), mat, bpy.context.scene.camera)
+                                     else (0.0001, BAR_H * 0.7, 0.0002), mat, hud)
                            for name, mat in (("bar_frame", m["black"]), ("bar_fill", m["fill"])))
     for x, power in ((-0.55, 5.0), (0.42, 2.5)):  # tall strip lights: what makes steel look like steel
         strip = studio.area(f"strip{power}", (x, -0.45, 0.16), power, 0.05, (1.0, 0.97, 0.92), (0, 0, 0.08))
@@ -157,11 +162,12 @@ def build(timeline):
             (0.0, (0.0, 0, 0.192), 0.36, 0.07, -14),
             (start[1] - 0.01, (0.0, 0, 0.190), 0.30, 0.06, 4),
             (start[1], (0.0, 0, 0.150), 1.05, 0.36, -4),
+            (at(1, 0.45), (0.0, 0, 0.085), 0.55, 0.13, 16),
             (at(1, 1.0), (0.0, 0, 0.130), 0.84, 0.30, 8),
             (at(2, 0.55), (0.0, 0, 0.105), 0.90, 0.22, -6),
             (at(2, 1.0), (0.0, 0, 0.100), 0.80, 0.18, 4),
-            (at(3, 0.45), (0.0, 0, 0.100), 0.62, 0.15, 6),
-            (at(3, 1.0), (0.0, 0, 0.050), 0.38, 0.12, -8),
+            (at(3, 0.45), (0.0, 0, 0.150), 0.72, 0.15, 6),
+            (at(3, 1.0), (0.0, 0, 0.110), 0.52, 0.12, -8),
             (at(4, 0.22), (0.0, 0, 0.176), 0.36, 0.05, -6),
             (at(4, 1.0), (0.0, 0, 0.185), 0.31, 0.04, 6),
             (at(5, 0.5), (0.0, 0, 0.190), 0.34, 0.04, -8),
@@ -181,7 +187,8 @@ def build(timeline):
         dist, high, angle = (mix(a[j], b[j], k) for j in (2, 3, 4))
         angle = math.radians(angle - 90)
         pos = target + Vector((math.cos(angle) * dist, math.sin(angle) * dist, high))
-        studio.look(pos + drift(t, dist * 0.004), target, lens=70, fstop=None)
+        studio.look(pos + drift(t, dist * 0.004), target, lens=70, fstop=6.0)  # shallow enough that the kitchen softens, the cooker stays sharp
+        return (pos - target).length
 
     def update(t):
         inside = 1.0 if start[1] <= t < at(7, 0.09) else 0.0  # cut open on a cut of the camera, never animated
@@ -267,7 +274,8 @@ def build(timeline):
 
         shown = ramp(t, start[1], start[1] + 0.3) * (1 - ramp(t, at(3, 0.8), at(3, 0.9)))
         number.hide_render = shown < 0.02
-        number.scale = [max(shown, 0.001)] * 3
+        pop = 1 + 0.3 * math.sin(math.pi * clamp((t - at(3, 0.45)) / 0.3))  # a pop when it reaches 120
+        number.scale = [max(shown, 0.001) * pop] * 3
         if shown >= 0.02:
             degrees = round(mix(100, 120, ramp(t, at(3, 0.0), at(3, 0.45))))
             number.data.body = f"{degrees}°C"
@@ -276,6 +284,7 @@ def build(timeline):
             part_.hide_render = gauge < 0.02
         bar_fill.scale = (max(p * BAR, 0.0001), BAR_H * 0.7, 0.0002)
         bar_fill.location = (-BAR / 2 + p * BAR / 2, BAR_Y, -DEPTH + 0.0005)  # in front of the frame, no z-fighting
-        camera(t)
+        k = 0.93 * camera(t) / DEPTH
+        hud.scale = (k, k, k)
 
     return update

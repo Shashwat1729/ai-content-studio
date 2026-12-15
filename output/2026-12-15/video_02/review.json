@@ -9,11 +9,11 @@
   },
   "hook_and_story": {
     "pass": false,
-    "note": "Critic on cut 3: hook 6, pacing 5. Wrinkle, rewind, re-wrinkle breaks the single process; the grip idea is told and not shown."
+    "note": "Critic cut 4: hook 7, pacing 7, script 7.5. The question is right and captioned from 0 s, but the wrinkle, rewind, re-wrinkle flips (four state changes) still break one continuous process, and the grip idea is told, not shown."
   },
   "hindi_language": {
     "pass": true,
-    "note": "Text reviewed; natural spoken Hindi after fixes. Critic still calls the salt-balance line textbook. Voice not checked by ear."
+    "note": "Text reviewed; natural spoken Hindi after fixes. Critic still calls the salt-balance line textbook. Voice not checked by ear. Rewritten hook line; voice is now Piper Pratham (user's pick), not checked by ear."
   },
   "english_language": {
     "pass": true,
@@ -25,7 +25,7 @@
   },
   "visual_quality": {
     "pass": false,
-    "note": "Critic on cut 3: visuals 5, subject 5, thumbnail 3 (thumbnail and water drops changed since; not re-scored). Nerves read as a wiring diagram, no fingertip cross-section, the hand never acts."
+    "note": "Critic cut 4: visuals 6, subject 6.5, motion 5.5, thumbnail 6.5. Skin is convincing; still a gradient void with no place or person, the inside view reads as a wiring diagram, no fingertip cross-section, the hand never acts."
   },
   "scene_consistency": {
     "pass": true,
@@ -36,8 +36,9 @@
     "note": "Titles and descriptions match the script; grip stated as debated; platforms distinct."
   },
   "not_verified": [
+    "independent re-score of the final cut after the proof-shot and thumbnail changes",
+    "listening to narration, effects and the Hindi pronunciation of नर्व्स",
     "listening to narration, music and effects",
-    "watching at full speed on a phone",
-    "independent re-score of the final cut after the proof-shot and thumbnail changes"
+    "watching at full speed on a phone"
   ]
 }

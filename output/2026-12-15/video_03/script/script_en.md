@@ -1,6 +1,6 @@
 # Why a pressure cooker whistles: English narration
 
-Why does a pressure cooker whistle? A fight between steam and a tiny weight!
+Why does a pressure cooker whistle? The real answer is a fight going on inside!
 
 In an open pot, water can't pass a hundred degrees. The extra heat just floats off as steam.
 
@@ -10,7 +10,7 @@ So it climbs to about a hundred and twenty degrees, and your dal cooks in half t
 
 But pressure can't climb forever. So a weight sits on the vent.
 
-When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and there's your whistle!
+When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and that is the whistle!
 
 If the vent clogs, a safety plug gives way. Then stove off, clear the vent, fit a new plug.
 

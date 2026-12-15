@@ -1,6 +1,6 @@
 # Why fingers wrinkle in water: English narration
 
-These wrinkles aren't from swelling. Your own nerves make them!
+Why do your fingers wrinkle in water? It isn't the water, and it isn't swelling!
 
 Water seeps into your sweat pores and, scientists think, upsets the salt balance.
 

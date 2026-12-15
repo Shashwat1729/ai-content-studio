@@ -14,6 +14,7 @@ from pathlib import Path
 import av
 import numpy as np
 
+import seo
 import studio
 import voice as tts
 from build import names, scene_key, stale_lines
@@ -155,6 +156,8 @@ def validate(folder):
         y, ig = spec["youtube"][lang], spec["instagram"][lang]
         check(f"{lang}_metadata_limits", len(y["title"]) <= 100 and len(y["hashtags"]) <= 5 and len(ig["hashtags"]) <= 10
               and len(ig["caption"]) <= 2200 and y["description"] != ig["caption"], "title/hashtag limits, distinct per platform")
+        bad = seo.problems(spec, lang)
+        check(f"{lang}_seo", not bad, "; ".join(bad) or "title shape, search phrase up front, hashtags, language signal")
     # the finals on disk must be of the script and scene as they are now
     # (a later library edit does not disown a finished film, so only this video's scene and beats count)
     silent = next(iter(sorted((folder / "assets").glob(f"silent_{scene_key(folder)}-*.mp4"))), None)

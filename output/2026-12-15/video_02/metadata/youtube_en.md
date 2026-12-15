@@ -1,12 +1,12 @@
 # YouTube Shorts (English)
 
-**Title:** Your nerves wrinkle your fingers 💧
+**Title:** Why Do Fingers Wrinkle In Water? 💧
 
 **Description:**
 
-Pruney fingers are not swollen skin. Your nervous system narrows the blood vessels in your fingertips, and the skin folds. Whether the wrinkles help you grip is still debated.
+Why do fingers wrinkle in water? Pruney fingers are not swollen skin. Your nervous system narrows the blood vessels in your fingertips, and the skin folds. Whether the wrinkles help you grip is still debated.
 
-#Shorts #Science #HumanBody #Facts
+#Shorts #Science #HumanBody
 
 **Tags:** finger wrinkles, human body facts, why fingers wrinkle
 

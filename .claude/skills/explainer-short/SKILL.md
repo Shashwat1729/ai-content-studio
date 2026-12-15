@@ -15,14 +15,23 @@ Take the *grammar*, never their scripts, titles, characters or compositions.
 - **Show the mechanism.** Cutaways, x-ray, a glowing path for a signal, exaggerated deformation. If a line cannot
   be shown, rewrite the line.
 - **Lifelike, not photographic.** Real-looking skin and materials, soft studio light, shallow depth of field.
-- **Backdrop:** saturated blue gradient (`lib/studio.backdrop`). No scenery unless the story needs it.
+- **A place, not a void.** The reference Shorts are always somewhere (library, airport gate, lab) with the background blurred
+  (`research/zack_d_deep_study.md`). Use a set from `blender/lib/sets.py` (`kitchen()` exists) and `studio.look(..., fstop=6)`;
+  add a set the moment a topic needs a new place. Bare gradient only for an abstract subject. A person or hands belong in
+  the hook shot when the topic allows.
+- **Four formats, mechanism the majority:** mechanism ("How/Why ..."), what if, true person or animal story, and a concept
+  taught through a small scenario (a boarding gate for the sunk-cost fallacy). Vary across a week.
 - **Camera:** continuous arcs and push-ins, always moving a little, mostly pushing in. Subject sits above centre; captions own 75% height.
 - **Captions:** one to three words, white, thin dark edge, no box, in the language being spoken.
 - **Script:** starts with a question the viewer can answer wrongly, said over something already happening, then
-  mechanism, "but...", payoff that answers the hook, and a last line that loops to the first frame. 40-50 s,
-  about eight lines. Written to be said (everyday Hindi words), not translated word for word.
+  mechanism, "but...", payoff that answers the hook, and a last line that loops to the first frame. 30-40 s where the story allows (the reference median is 35 s),
+  about eight lines, a new angle or change at least every 3 s. Written to be said (everyday Hindi words), not translated word for word.
   Details and sources: `research/script_craft.md`.
 - **Honesty:** where evidence is disputed or small, the script says so.
+
+- **Titles and metadata:** title <= 8 words in the video's language, one emoji at the end, How / Why / What if first; keep a
+  `search_phrase` per language (what a person types) and open the description and Instagram caption with it.
+  Rules and evidence: `docs/AUDIENCE_AND_SEO.md`; enforced by `pipeline/seo.py`.
 
 ## Method
 1. Follow `docs/PRODUCTION_RUNBOOK.md`.

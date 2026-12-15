@@ -16,7 +16,7 @@
     },
     "hi_duration": {
       "pass": true,
-      "detail": "33.6s"
+      "detail": "35.0s"
     },
     "hi_no_black_frames": {
       "pass": true,
@@ -24,32 +24,36 @@
     },
     "hi_no_frozen_video": {
       "pass": true,
-      "detail": "longest still 0.21s"
+      "detail": "longest still 0.42s"
     },
     "hi_audio_level": {
       "pass": true,
       "detail": {
-        "lufs": -14.6,
-        "true_peak_db": -3.8,
+        "lufs": -14.5,
+        "true_peak_db": -1.9,
         "silences": 0
       }
     },
     "hi_subtitles": {
       "pass": true,
-      "detail": "41 cues"
+      "detail": "40 cues"
     },
     "hi_narration_intelligible": {
       "pass": true,
       "detail": {
-        "similarity": 0.883,
-        "weakest_line": 0,
-        "weakest": 0.825,
-        "heard": "कि जुर्या खाल पूलने से नहीं परती तुमहारी नर्वस बनाती है पानी पसीने के चेदो में गुस्ता है और माना जाता है, कि नमक का सन्तुलन भिगरता है नर्व सिक्नल देती हैं और अंदर खून की नल्या सिक्र जाती हैं उंगली का सिरा पिचकता है और उपर की खाल में सिलव्धे परती है तबूथ ठाद की एक हास नर्व खराब हो, तो उसे जुडी उंगल्या चिकनी ही रहती है. और एसा क्यों, शायत गीली चीस पकरने के लिए, इस पर वैग्यानिक अभी भी बहेस कर रहे हैं अग्ली बार उंगलिया से कुडे, तो याद रखना ये पानी नहीं तुमहारी नर्व्स हैं"
+        "similarity": 0.864,
+        "weakest_line": 3,
+        "weakest": 0.818,
+        "heard": "पानी में उमलिया क्यु सिकुर जाती है? वजह पानी नहीं कुछ होर है पानी पसीने के चेदो में गुस्ता है और माना जाता है कि नमक का संतुलन बिगरता है दर्व सिक्नल देती हैं और अंदर खून की नल्यासी कुर जाती हैं उमली का सिराप चबता है और उपा की खाल में सिलवते परती है सबुद राद की एक खास नर्व खराब हो, तो उसे जुडी उंडिलिया चिकनी ही रहती है। पर एसक क्यों, शाएद गीली चीस पकडने के लिए, इस पर वेग्याने कभी भी बहस कर रही है। अगली बार वुमलिया सिकुडे तो याद रखना या पानी नहीं तुमहारी नर्बस है"
       }
     },
     "hi_metadata_limits": {
       "pass": true,
       "detail": "title/hashtag limits, distinct per platform"
+    },
+    "hi_seo": {
+      "pass": true,
+      "detail": "title shape, search phrase up front, hashtags, language signal"
     },
     "en_resolution_9x16": {
       "pass": true,
@@ -61,7 +65,7 @@
     },
     "en_duration": {
       "pass": true,
-      "detail": "33.6s"
+      "detail": "35.0s"
     },
     "en_no_black_frames": {
       "pass": true,
@@ -69,19 +73,19 @@
     },
     "en_no_frozen_video": {
       "pass": true,
-      "detail": "longest still 0.17s"
+      "detail": "longest still 0.42s"
     },
     "en_audio_level": {
       "pass": true,
       "detail": {
-        "lufs": -14.9,
-        "true_peak_db": -4.3,
+        "lufs": -14.8,
+        "true_peak_db": -4.2,
         "silences": 0
       }
     },
     "en_subtitles": {
       "pass": true,
-      "detail": "40 cues"
+      "detail": "41 cues"
     },
     "en_narration_intelligible": {
       "pass": true,
@@ -89,12 +93,16 @@
         "similarity": 1.0,
         "weakest_line": 0,
         "weakest": 1.0,
-        "heard": "These wrinkles aren't from swelling. Your own nerves make them. Water seeps into your sweat pores and scientists think, upsets the salt balance. Your nerves fire, and the blood vessels inside squeeze tight. The fingertip shrinks and the skin on top folds into ridges. The proof. Damage one key nerve and the fingers it serves stay smooth. But why, maybe for a better wet grip, scientists are still arguing about it. So next bath, when your fingers crumple, remember that isn't the water, that's you."
+        "heard": "Why do your fingers wrinkle in water? It isn't the water and it isn't swelling. Water seeps into your sweat pores and scientists think upsets the salt balance. Your nerves fire, and the blood vessels inside squeeze tight. The fingertip shrinks and the skin on top folds into ridges. the proof, damage one key nerve, and the fingers it serves stay smooth. But why, maybe for a better wet grip, scientists are still arguing about it. So next bath, when your fingers crumple, remember that isn't the water. That's you."
       }
     },
     "en_metadata_limits": {
       "pass": true,
       "detail": "title/hashtag limits, distinct per platform"
+    },
+    "en_seo": {
+      "pass": true,
+      "detail": "title shape, search phrase up front, hashtags, language signal"
     },
     "render_is_current": {
       "pass": true,
@@ -106,7 +114,7 @@
     },
     "sources": {
       "pass": true,
-      "detail": "5 sources"
+      "detail": "4 different pages for 5 claims"
     }
   },
   "review": {

@@ -1,20 +1,20 @@
 {
-  "duration": 33.625,
+  "duration": 35.0,
   "fps": 24,
   "lines": [
     {
-      "hi": "ये झुर्रियाँ खाल फूलने से नहीं पड़तीं, तुम्हारी नर्व्स बनाती हैं!",
-      "en": "These wrinkles aren't from swelling. Your own nerves make them!",
+      "hi": "पानी में उंगलियाँ क्यों सिकुड़ जाती हैं? वजह पानी नहीं, कुछ और है!",
+      "en": "Why do your fingers wrinkle in water? It isn't the water, and it isn't swelling!",
       "visual": "Smooth fingertips crumple into ridges",
       "sfx": [
         "impact",
         "shimmer@0.2"
       ],
       "start": 0.0,
-      "dur": 4.22,
+      "dur": 4.809,
       "voiced": {
-        "hi": 3.9,
-        "en": 3.347
+        "hi": 3.936,
+        "en": 4.489
       }
     },
     {
@@ -28,11 +28,11 @@
         "drip@0.6",
         "drip@0.75"
       ],
-      "start": 4.22,
-      "dur": 5.38,
+      "start": 4.809,
+      "dur": 5.586,
       "voiced": {
-        "hi": 5.24,
-        "en": 5.009
+        "hi": 5.446,
+        "en": 5.153
       }
     },
     {
@@ -43,11 +43,11 @@
         "whoosh",
         "heartbeat@0.45"
       ],
-      "start": 9.6,
-      "dur": 3.838,
+      "start": 10.395,
+      "dur": 4.182,
       "voiced": {
-        "hi": 3.698,
-        "en": 3.53
+        "hi": 4.042,
+        "en": 3.581
       }
     },
     {
@@ -57,11 +57,11 @@
       "sfx": [
         "boom@0.3"
       ],
-      "start": 13.438,
-      "dur": 4.109,
+      "start": 14.577,
+      "dur": 4.134,
       "voiced": {
-        "hi": 3.969,
-        "en": 3.879
+        "hi": 3.975,
+        "en": 3.994
       }
     },
     {
@@ -73,11 +73,11 @@
         "impact@0.33",
         "shimmer@0.65"
       ],
-      "start": 17.548,
-      "dur": 5.136,
+      "start": 18.711,
+      "dur": 5.215,
       "voiced": {
-        "hi": 4.816,
-        "en": 4.34
+        "hi": 4.896,
+        "en": 4.423
       }
     },
     {
@@ -91,11 +91,11 @@
         "drip@0.75",
         "drip@0.9"
       ],
-      "start": 22.684,
-      "dur": 5.833,
+      "start": 23.926,
+      "dur": 5.538,
       "voiced": {
-        "hi": 5.693,
-        "en": 4.875
+        "hi": 5.398,
+        "en": 5.129
       }
     },
     {
@@ -105,11 +105,11 @@
       "sfx": [
         "whoosh"
       ],
-      "start": 28.517,
-      "dur": 4.874,
+      "start": 29.464,
+      "dur": 5.287,
       "voiced": {
-        "hi": 4.558,
-        "en": 4.734
+        "hi": 5.147,
+        "en": 4.908
       }
     }
   ]

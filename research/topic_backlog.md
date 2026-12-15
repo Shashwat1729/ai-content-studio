@@ -16,3 +16,13 @@ tools can show it. Editorial judgement, not data. Facts are **not yet verified**
 | 8 | दिल्ली की धुंध फँस क्यों जाती है? | earth science | 3 | 5 | 3 | City model needed; seasonal |
 
 Made: why fingers wrinkle in water (2026-12-15). Next two: 1 and 2 (different categories).
+
+## Other formats to mix in (from `research/zack_d_deep_study.md`; ideas only, facts unverified)
+| Format | Idea (Hindi hook) | Search phrase | Note |
+|---|---|---|---|
+| What if | अगर हमारे चार हाथ होते तो क्या होता? | what if humans had four arms | needs a person; no reference channel copy: pick our own angle |
+| What if | अगर पूरी दुनिया में एक साथ सब कूद जाएँ? | what if everyone jumped at once | physics, safe, no fake claims |
+| Concept in a scenario | रेलवे टिकट के पैसे डूब जाएँ, फिर भी ट्रेन क्यों न पकड़ें? (sunk cost) | sunk cost fallacy in hindi | a station platform set; Indian context |
+| Concept in a scenario | "बस एक और ओवर" क्यों नहीं रुकते? (loss chasing) | why we can't stop | careful: no gambling promotion |
+| Person or animal story | A real documented story with a named source | (from the source) | only with a primary source; never invent a person |
+| Safety | गैस सिलेंडर से लीक की गंध कैसे आती है? | why does lpg smell | kitchen set exists; high relevance in India |

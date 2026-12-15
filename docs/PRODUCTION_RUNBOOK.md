@@ -10,7 +10,9 @@ Load the `explainer-short` skill (.claude/skills/explainer-short) first: style, 
    `politics`, enforced). News needs a dated primary source, and both sides where they differ.
 3. **Research.** Open the sources. Each claim gets a `{claim, url}` entry; say how sure each one is in the brief.
 4. **Write the spec** in `specs/` (copy the latest). 10-12 lines, 35-50 s, each with `hi`, `en`, `visual`, `sfx`.
-   Add `voice`, `sources`, `youtube.{hi,en}`, `instagram.{hi,en}`, `thumbnail.{t,hi,en}`.
+   Add `voice`, `sources`, `search_phrase.{hi,en}` (what a person types to find this), `youtube.{hi,en}`, `instagram.{hi,en}`,
+   `thumbnail.{t,hi,en}`. Titles <= 8 words, one emoji at the end; description and caption open with the search phrase
+   (`docs/AUDIENCE_AND_SEO.md`).
    `say_hi` / `say_en` override what is read aloud when the written form is mispronounced.
 5. **Claim:** `$P pipeline/build.py new specs/NAME.json` (prints the folder; refuses likely repeats).
 6. **Review the script** with a subagent using `agents/script-reviewer.md`. Fix must-fix items.
@@ -25,3 +27,4 @@ Load the `explainer-short` skill (.claude/skills/explainer-short) first: style, 
 13. **Write** `DIR/research/brief.md` and `DIR/review.json` (keys in `pipeline/validate.py`; add `not_verified`).
 14. **Validate:** `$P pipeline/validate.py DIR`. Fix only the failed part and re-run.
 15. Update state files; write the daily report; `studio.py export`.
+16. After publishing (a human step), add the results to `research/performance_log.md`.

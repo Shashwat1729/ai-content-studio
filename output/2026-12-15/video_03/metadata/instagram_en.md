@@ -2,7 +2,7 @@
 
 **Caption:**
 
-Cut a pressure cooker open and the whistle makes sense 🍲 Steam has to lift a weight to get out.
+Why does a pressure cooker whistle? 🍲 Steam fights a tiny weight to get out, and the water inside gets hotter than 100 degrees.
 
 Send this to whoever loses count of the whistles.
 

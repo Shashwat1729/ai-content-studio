@@ -1,7 +1,8 @@
 # Next actions
-1. Ask the user to watch and listen to videos 2 and 3 (audio has never been heard by the author).
-2. Remaining defects from the critic of video 3 cut 2: no kitchen behind the stove (counter, tile, blurred depth), steam
-   still soft spheres (try volumetric steam, proven on a still), flat grey cut weight, hook gives its answer in the same
-   line (hold the question), 5-11 s slow drift, captions cover the stove.
-3. Give video 2 the same treatment: question hook, rewritten script, re-render (about 40 min).
-4. Re-score with a fresh critic after each change; record in scores.md. Do not mark anything completed by hand.
+1. Ask the user to watch and listen to videos 2 and 3 (audio has never been heard by the author), then publish a first
+   pair and fill research/performance_log.md after 24 h and 7 days: that is the first real evidence.
+2. Remaining visual gaps (latest critics): no person in the hook shot; steam still soft spheres (try volumetric, proven on a
+   still); cut weight flat grey; video 2 has no set behind the hand (see-through skin blocks depth of field: try a sharp
+   tiled wall without blur); videos run 35-45 s.
+3. New formats from the study (what-if, concept-in-a-scenario, safety): see research/topic_backlog.md; make one as a test.
+4. Re-score with a fresh critic after each change; record in scores.md. Never mark a video completed by hand.

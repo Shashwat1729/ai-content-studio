@@ -2,7 +2,7 @@
 
 **Automatic (validate.py), for the Hindi and the English video each:** all deliverables present; 1080x1920 H.264 yuv420p + AAC; 20-90 s; every frame decodes;
 no black frames; no still longer than 1.5 s; -16.5 to -12 LUFS, peak <= -0.5 dB, no 1.2 s silence; SRT ordered,
-<= 2 lines of <= 42 chars; speech-to-text similarity >= 0.75 on average and >= 0.6 for every line; platform limits; sources on at least 2 different pages.
+<= 2 lines of <= 42 chars; speech-to-text similarity >= 0.75 on average and >= 0.6 for every line; platform limits; **title shape, search phrase, hashtags and language signal per language (`pipeline/seo.py`)**; sources on at least 2 different pages.
 
 **Reviewed by Claude (review.json, each needs a note):** facts, originality, hook_and_story, hindi_language,
 english_language, translation, visual_quality, scene_consistency, metadata_accuracy.

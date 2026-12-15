@@ -224,6 +224,45 @@ class Sources(unittest.TestCase):
         self.assertEqual(validate.distinct_sources(claims + [{"claim": "c", "url": "https://y.org/"}]), 2)
 
 
+class Seo(unittest.TestCase):
+    def spec(self, **over):
+        y = {"title": "Why Does A Cooker Whistle? 🍲", "description": "Why does a cooker whistle? Steam lifts a weight.",
+             "hashtags": ["#Shorts", "#Science"], "tags": ["a", "b", "c"]}
+        i = {"caption": "Why does a cooker whistle? 🍲 Steam fights a weight.", "hashtags": ["#a", "#b", "#c"]}
+        spec = {"search_phrase": {"en": "why does a cooker whistle"}, "youtube": {"en": {**y, **over}}, "instagram": {"en": i}}
+        return spec
+
+    def test_a_good_spec_passes(self):
+        import seo
+        self.assertEqual(seo.problems(self.spec(), "en"), [])
+
+    def test_each_rule_catches_its_own_fault(self):
+        import seo
+        text = lambda **o: " ".join(seo.problems(self.spec(**o), "en"))
+        self.assertIn("emoji", text(title="Why Does A Cooker Whistle"))
+        self.assertIn("emoji", text(title="Why 🍲 Does A Cooker Whistle? 🍲"))
+        self.assertIn("words", text(title="Why Does A Pressure Cooker Make That Loud Noise Every Time? 🍲"))
+        self.assertIn("open with the search phrase", text(description="Steam lifts a weight. Why does a cooker whistle?"))
+        self.assertIn("#Shorts", text(hashtags=["#Science", "#Facts"]))
+        self.assertIn("tags", text(tags=["a"]))
+
+    def test_hindi_is_compared_with_its_vowel_signs_intact(self):
+        import seo
+        self.assertEqual(seo.squash("कुकर सीटी क्यों मारता है?"), "कुकर सीटी क्यों मारता है")
+
+    def test_empty_title_and_emoji_selector_are_handled(self):
+        import seo
+        self.assertIn("emoji", " ".join(seo.problems(self.spec(title=""), "en")))
+        self.assertNotIn("emoji", " ".join(seo.problems(self.spec(title="Why Does A Cooker Whistle? ☀\ufe0f"), "en")))
+
+    def test_language_signal_and_missing_phrase(self):
+        import seo
+        spec = self.spec(title="कुकर क्यों? 🍲")
+        self.assertIn("Devanagari", " ".join(seo.problems(spec, "en")))
+        del spec["search_phrase"]
+        self.assertIn("search_phrase missing", " ".join(seo.problems(spec, "en")))
+
+
 class Engines(unittest.TestCase):
     def test_the_voice_name_picks_the_engine_and_speed_becomes_that_engines_setting(self):
         import voice

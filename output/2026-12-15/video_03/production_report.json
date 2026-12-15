@@ -16,7 +16,7 @@
     },
     "hi_duration": {
       "pass": true,
-      "detail": "44.7s"
+      "detail": "45.1s"
     },
     "hi_no_black_frames": {
       "pass": true,
@@ -24,32 +24,36 @@
     },
     "hi_no_frozen_video": {
       "pass": true,
-      "detail": "longest still 0.46s"
+      "detail": "longest still 0.29s"
     },
     "hi_audio_level": {
       "pass": true,
       "detail": {
         "lufs": -14.6,
-        "true_peak_db": -4.2,
+        "true_peak_db": -4.3,
         "silences": 0
       }
     },
     "hi_subtitles": {
       "pass": true,
-      "detail": "53 cues"
+      "detail": "52 cues"
     },
     "hi_narration_intelligible": {
       "pass": true,
       "detail": {
-        "similarity": 0.875,
-        "weakest_line": 5,
-        "weakest": 0.734,
-        "heard": "क्या तुमे पता है कुकर सीटी क्यु मारता है? बहाप और एक छोते से वजन की लगाए पूले बर्तन में पानी सो दिगरी से उपर नहीं जाता बाखिय आंच भाब बनकर उर्जाती है अब दखन बन्द करो, भाप फस जाती है, प्रेशर बन्ता है, और पानियोर नहीं पाता। तब पानी करीब एक सो भीस टिगरी तक गर्म होता है और दाल आदे वक्त में कल जाती है पर प्रेशर बरता ही रहा तो खत्रा है इसलिये वेंट पर एक वजन रख़ा है दब भाब का दख का वजन से बहरी परता है, वजन उट़ता है, भाब भाध और बस्तिहे सीटी. वेंट बन्द हो जाए, तो सेफ्टी प्लग खुल कर भाप निकाल देता है फिर गेस बन्द, नया प्लग तु अगली सीटी पर समझना कुकर बुला नहीं रहा, अपना प्रेश़ संभाल रहा है."
+        "similarity": 0.907,
+        "weakest_line": 1,
+        "weakest": 0.84,
+        "heard": "कुकर सीटी क्यो मारता है इसका हसली जबाब आंदर चल रही एक लडाई है पूले बर्टन में पानी सो दिगरी से उपर नहीं जाता बाकी आंच्भाब बनकर उर्जाती है अब दखन बंद करो भाप फस चाती है, प्रेशर बंता है, और पानी उड नहीं पाता। तब पानी करीब एक स्वाभीस टिगरी तग गर्म हुता है और दाल आधे वक्त में गल जाती है पर प्रेशर बरता ही रहा तो खत्रा है इसलिये विंट पर एक वजन रखा है जब भाब का दखका वजन से बारी परता है, वजन उपता है, भाब बाहर और यही है सीटी. वेंट बंद हो जाए, तो सेप्टी प्लग फुलकर भाप निकाल देता है फिर गेस बंद नया प्लग तो अगली सीटी पर समजना, कुकर बुला नहीं रहा, अपना प्रेशर संभाल रहा है."
       }
     },
     "hi_metadata_limits": {
       "pass": true,
       "detail": "title/hashtag limits, distinct per platform"
+    },
+    "hi_seo": {
+      "pass": true,
+      "detail": "title shape, search phrase up front, hashtags, language signal"
     },
     "en_resolution_9x16": {
       "pass": true,
@@ -61,7 +65,7 @@
     },
     "en_duration": {
       "pass": true,
-      "detail": "44.7s"
+      "detail": "45.1s"
     },
     "en_no_black_frames": {
       "pass": true,
@@ -69,7 +73,7 @@
     },
     "en_no_frozen_video": {
       "pass": true,
-      "detail": "longest still 0.46s"
+      "detail": "longest still 0.25s"
     },
     "en_audio_level": {
       "pass": true,
@@ -81,20 +85,24 @@
     },
     "en_subtitles": {
       "pass": true,
-      "detail": "54 cues"
+      "detail": "53 cues"
     },
     "en_narration_intelligible": {
       "pass": true,
       "detail": {
-        "similarity": 0.961,
+        "similarity": 0.957,
         "weakest_line": 3,
         "weakest": 0.806,
-        "heard": "Why does a pressure cooker whistle a fight between steam and a tiny weight? In an open pot, water can't pass 100 degrees, the extra heat just floats off as steam. Now lock the lid. The steam is trapped, pressure builds, and the water can't escape. So it climbs to about 120 degrees, and your dow cooks in half the time. The pressure can't climb forever, so a weight sits on the vent. When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and there's your whistle. If the vent clogs, a safety plug gives way, then stove off, clear the vent, fit a new plug. So next time it whistles it isn't calling you, it's keeping its pressure in check."
+        "heard": "Why does a pressure cooker whistle? The real answer is a fight going on inside. In an open pot, water can't pass 100 degrees, the extra heat just floats off as steam. Now lock the lid. The steam is trapped, pressure builds, and the water can't escape. So it climbs to about 120 degrees, and your dow cooks in half the time. The pressure can't climb forever, so a weight sits on the vent. When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and that is the whistle. If the vent clogs, a safety plug gets away, then stove off, clear the vent, fit a new plug. So next time it whistles it isn't calling you, it's keeping its pressure in check."
       }
     },
     "en_metadata_limits": {
       "pass": true,
       "detail": "title/hashtag limits, distinct per platform"
+    },
+    "en_seo": {
+      "pass": true,
+      "detail": "title shape, search phrase up front, hashtags, language signal"
     },
     "render_is_current": {
       "pass": true,

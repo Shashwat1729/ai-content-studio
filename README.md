@@ -14,6 +14,18 @@ the machine: Claude Code is the researcher, writer, animator and reviewer, and o
 > [STATE.md](STATE.md) for where things stand and [`.claude/skills/explainer-short/scores.md`](.claude/skills/explainer-short/scores.md)
 > for every score as it was given.
 
+## Who it is for, and how it is found
+
+Primary audience: **Hindi-first viewers in India on phones** (YouTube Shorts reaches 650 M+ monthly logged-in viewers there,
+per Google), with the English cut for English-comfortable Indians. Each video is published as two separate uploads, one per
+language, so each carries a clean language signal. The reference channel (Zack D. Films, 30 M subscribers) was studied in depth
+(`research/zack_d_deep_study.md`: 192 titles, metadata of 90 Shorts, frame studies), and the strategy built from it, with every
+claim graded as measured, official or merely claimed, is in [docs/AUDIENCE_AND_SEO.md](docs/AUDIENCE_AND_SEO.md). Headlines:
+median 35 s, a place and a person rather than a void, one question hook, titles of 6 words with one emoji, fixed daily slots,
+and a `search_phrase` per language that opens the description and caption. `pipeline/seo.py` enforces the metadata rules.
+Nothing has been published yet, so none of it is proven on a real channel: [research/performance_log.md](research/performance_log.md)
+is where results go.
+
 ## What one video produces
 
 For each video, in `output/YYYY-MM-DD/video_NN/` (never overwritten):
@@ -94,8 +106,8 @@ In `video.json`, `voice.hi` and `voice.en` take `{"name": ..., "speed": ...}`:
 
 | Name | Engine | Notes |
 |---|---|---|
-| `hf_alpha`, `hm_omega`, `am_michael`, ... | Kokoro, local | default |
-| `piper:hi_IN-pratham-medium` | Piper, local | Hindi, offline; also `priyamvada`, `rohan` |
+| `am_michael`, `hf_alpha`, `hm_omega`, ... | Kokoro, local | English default |
+| `piper:hi_IN-pratham-medium` | Piper, local | Hindi default (chosen by listening); also `priyamvada`, `rohan` |
 | `hi-IN-MadhurNeural`, `hi-IN-SwaraNeural` | Microsoft neural voices via `edge-tts` | needs internet when rendering |
 
 Voice quality can only be judged by ear. The automatic check is a speech-to-text round trip, line by line.
@@ -105,6 +117,8 @@ Voice quality can only be judged by ear. The automatic check is a speech-to-text
 - **Automatic** ([QUALITY_STANDARDS.md](QUALITY_STANDARDS.md)): resolution and codecs, length, no black or frozen
   frames, no stretch where the picture barely moves, loudness and peak, captions, narration recognised line by
   line, platform limits, sources on at least two different pages, finals rendered from the current script and scene.
+- **Discovery metadata** (`pipeline/seo.py`): title of at most 8 words with one trailing emoji, a `search_phrase` that opens the
+  description and the Instagram caption, `#Shorts` plus 2-5 hashtags, at least 3 tags, Devanagari for Hindi only.
 - **Reviewed by Claude** (`review.json`, each with a note): facts, originality, hook and story, Hindi, English,
   translation, visual quality, scene consistency, metadata accuracy.
 - **Independent critic**: a fresh agent scores eleven axes from 0 to 10 ([agents/quality-critic.md](agents/quality-critic.md)).
@@ -115,13 +129,13 @@ Voice quality can only be judged by ear. The automatic check is a speech-to-text
 
 ```
 pipeline/    studio.py (history, search), build.py, voice.py, audio.py, subtitles.py, validate.py
-blender/     render.py and lib/ (studio, person, hand, props, materials, geometry)
+blender/     render.py and lib/ (studio, sets, person, hand, props, materials, geometry)
 specs/       one JSON per video idea
 database/    schema.sql (history.db is created and exported by the pipeline)
 output/      one folder per video
-research/    reference-channel analysis, topic backlog, script craft notes
+research/    reference-channel studies, topic backlog, script craft notes, performance log
 agents/      briefs for the reviewer subagents
-docs/        runbook, code review record
+docs/        runbook, audience and SEO strategy, code review record
 tests/       unit tests for everything that does not need Blender
 scripts/     setup.sh
 ```
@@ -131,8 +145,10 @@ rendered media.
 
 ## Known limits
 
-- Scenes built from simple shapes plateau around 5 out of 10 for visuals; real volumetric steam, better flame
-  and food geometry and more recognisable objects are the next capabilities to add.
+- Scenes built from simple shapes plateau around 6 out of 10 for visuals. A kitchen set with depth of field was added for
+  the pressure cooker; still missing: a person in the hook shot, volumetric steam, richer food and flame geometry.
+- The reference channel's strategy is measured from outside; its real analytics are not available, and our own results do not
+  exist until videos are published and logged.
 - Audio is never heard by the author. Hindi quality in particular needs a human listener.
 - `scripts/setup.sh` has been run in pieces, not from an empty folder.
 - Only `blender/lib/geometry.py` has unit tests; the rest of `blender/` needs Blender to run.

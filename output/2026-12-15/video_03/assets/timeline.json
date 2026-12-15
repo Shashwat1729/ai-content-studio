@@ -1,20 +1,20 @@
 {
-  "duration": 44.666666666666664,
+  "duration": 45.125,
   "fps": 24,
   "lines": [
     {
-      "hi": "क्या तुम्हें पता है कुकर सीटी क्यों मारता है? भाप और एक छोटे से वज़न की लड़ाई!",
-      "en": "Why does a pressure cooker whistle? A fight between steam and a tiny weight!",
+      "hi": "कुकर सीटी क्यों मारता है? इसका असली जवाब, अंदर चल रही एक लड़ाई है!",
+      "en": "Why does a pressure cooker whistle? The real answer is a fight going on inside!",
       "visual": "Close on the vent weight as steam kicks it and it rattles",
       "sfx": [
         "whistle@0.5",
         "impact@0.55"
       ],
       "start": 0.0,
-      "dur": 4.886,
+      "dur": 5.126,
       "voiced": {
-        "hi": 4.566,
-        "en": 4.393
+        "hi": 4.624,
+        "en": 4.806
       }
     },
     {
@@ -25,10 +25,10 @@
         "whoosh",
         "sizzle@0.1"
       ],
-      "start": 4.886,
+      "start": 5.126,
       "dur": 6.406,
       "voiced": {
-        "hi": 5.324,
+        "hi": 5.432,
         "en": 6.266
       }
     },
@@ -40,10 +40,10 @@
         "impact@0.4",
         "riser@1"
       ],
-      "start": 11.292,
-      "dur": 5.724,
+      "start": 11.532,
+      "dur": 5.784,
       "voiced": {
-        "hi": 5.584,
+        "hi": 5.644,
         "en": 4.971
       }
     },
@@ -56,10 +56,10 @@
         "heartbeat@0.5",
         "shimmer@0.75"
       ],
-      "start": 17.016,
-      "dur": 5.578,
+      "start": 17.316,
+      "dur": 5.701,
       "voiced": {
-        "hi": 5.258,
+        "hi": 5.381,
         "en": 5.116
       }
     },
@@ -71,27 +71,27 @@
         "whoosh",
         "tick@0.5"
       ],
-      "start": 22.594,
-      "dur": 4.533,
+      "start": 23.017,
+      "dur": 4.501,
       "voiced": {
-        "hi": 4.393,
+        "hi": 4.361,
         "en": 3.616
       }
     },
     {
-      "hi": "जब भाप का धक्का वज़न से भारी पड़ता है, वज़न उठता है, भाप बाहर, और बजती है सीटी!",
-      "en": "When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and there's your whistle!",
+      "hi": "जब भाप का धक्का वज़न से भारी पड़ता है, वज़न उठता है, भाप बाहर, और यही है सीटी!",
+      "en": "When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and that is the whistle!",
       "visual": "The weight lifts a little and rattles; a tight jet of steam escapes under it",
       "sfx": [
         "riser@0.4",
         "whistle@0.55",
         "clink@0.95"
       ],
-      "start": 27.127,
-      "dur": 6.409,
+      "start": 27.519,
+      "dur": 6.508,
       "voiced": {
-        "hi": 5.473,
-        "en": 6.089
+        "hi": 5.498,
+        "en": 6.188
       }
     },
     {
@@ -103,10 +103,10 @@
         "riser@0.4",
         "boom@0.45"
       ],
-      "start": 33.536,
+      "start": 34.027,
       "dur": 6.147,
       "voiced": {
-        "hi": 5.597,
+        "hi": 5.876,
         "en": 6.007
       }
     },
@@ -118,10 +118,10 @@
         "whoosh",
         "whistle@0.6"
       ],
-      "start": 39.683,
+      "start": 40.174,
       "dur": 4.714,
       "voiced": {
-        "hi": 4.553,
+        "hi": 4.528,
         "en": 4.574
       }
     }
