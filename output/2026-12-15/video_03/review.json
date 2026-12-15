@@ -9,7 +9,7 @@
   },
   "hook_and_story": {
     "pass": false,
-    "note": "Critic cut 2: hook 6, pacing 6.5, script 7. It is a question now, but the answer comes in the same 4.9 s line, so nothing is left open. Hard cut at 4.9 s fixed the one-framing stretch; 5-11 s is still a slow drift."
+    "note": "Critic cut 3: hook 6.5, pacing 6, script 7.5. The question is held open by 'a fight going on inside' but the fight is not dramatised in the first 5 s; 5-11 s improved with a second angle (not re-scored); 45 s against a 35 s reference median."
   },
   "hindi_language": {
     "pass": true,
@@ -25,7 +25,7 @@
   },
   "visual_quality": {
     "pass": false,
-    "note": "Critic cut 2: visuals 6.5, subject 6, motion 6. Still no kitchen, steam is soft spheres, cut weight is flat grey; flames were capsules and are now cones (author's check on stills only, not re-scored)."
+    "note": "Critic cut 3 (before the readout-in-focus fix): visuals 7, subject 7, motion 6.5. Kitchen set fixed 'no place'; steam is still soft spheres, cut weight flat grey, no person in the hook shot. The latest render was not re-scored."
   },
   "scene_consistency": {
     "pass": true,
@@ -38,7 +38,6 @@
   "not_verified": [
     "listening to narration, whistle and effects",
     "watching at full speed on a phone",
-    "independent re-score after the lid-timing, readout and flame fixes",
-    "Hindi MP4 and Hindi thumbnail were not opened by the critic"
+    "independent re-score of the final render (readout fix, second angle, new thumbnail)"
   ]
 }
