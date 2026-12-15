@@ -1,0 +1,287 @@
+{
+  "duration": 48.06666666666667,
+  "lines": [
+    {
+      "hi": "ये टूटता तारा, तारा है ही नहीं!",
+      "en": "That falling star? It isn't a star at all!",
+      "visual": "A huge streak is already crossing the sky as Chiku points up, amazed; smash cut to the 'star': a tumbling stone",
+      "sfx": [
+        "impact",
+        "whoosh@0.45"
+      ],
+      "words": [
+        {
+          "t": "तारा नहीं!",
+          "at": 0.5
+        }
+      ],
+      "start": 0.0,
+      "dur": 2.118
+    },
+    {
+      "hi": "ये तो अक्सर रेत के दाने या कंकड़ जितना नन्हा टुकड़ा होता है!",
+      "en": "It's usually a crumb as small as a grain of sand or a pebble!",
+      "visual": "A grain, then a pebble, bounce onto a one rupee coin; Chiku holds the pebble up to the camera",
+      "sfx": [
+        "whoosh"
+      ],
+      "words": [
+        {
+          "t": "रेत का दाना",
+          "at": 0.2
+        },
+        {
+          "t": "कंकड़!",
+          "at": 0.55
+        }
+      ],
+      "start": 2.438,
+      "dur": 4.168
+    },
+    {
+      "hi": "दिसंबर की जेमिनिड उल्का बारिश के कंकड़ तो इतने तेज़ आते हैं कि दिल्ली से आगरा, बस पाँच सेकंड में!",
+      "en": "Pebbles from December's Geminid shower come in so fast, they'd do Delhi to Agra in five seconds!",
+      "visual": "Night aerial map; the meteor crosses from Delhi to Agra while a timer counts to five",
+      "sfx": [
+        "whoosh",
+        "riser@0.95",
+        "tick@0.2",
+        "tick@0.4",
+        "tick@0.6",
+        "tick@0.8"
+      ],
+      "words": [
+        {
+          "t": "जेमिनिड!",
+          "at": 0.12
+        },
+        {
+          "t": "35 किमी / सेकंड",
+          "at": 0.58
+        }
+      ],
+      "start": 6.925,
+      "dur": 6.86
+    },
+    {
+      "hi": "हवा से टक्कर इतनी ज़ोरदार होती है कि ये भाप बनकर चमक उठता है!",
+      "en": "It hits the air so hard that it turns into glowing vapour!",
+      "visual": "Ride-along with the stone: air streams up, its face turns molten, sparks tear off, it shrinks",
+      "sfx": [
+        "impact",
+        "sizzle",
+        "sizzle@0.5"
+      ],
+      "words": [
+        {
+          "t": "टक्कर!",
+          "at": 0.2
+        },
+        {
+          "t": "भाप!",
+          "at": 0.62
+        }
+      ],
+      "start": 14.105,
+      "dur": 4.599
+    },
+    {
+      "hi": "और एवरेस्ट से भी कई गुना ऊपर, खेल खत्म!",
+      "en": "And many times higher than Everest, it's game over!",
+      "visual": "Camera climbs from a snowy peak to the altitude where streaks burst and vanish",
+      "sfx": [
+        "whoosh",
+        "pop@0.55",
+        "pop@0.75"
+      ],
+      "words": [
+        {
+          "t": "खेल खत्म!",
+          "at": 0.66
+        }
+      ],
+      "start": 19.024,
+      "dur": 2.912
+    },
+    {
+      "hi": "अब सुनो ट्विस्ट! ऐसी उल्का बारिश अक्सर धूमकेतु से आती है, पर ये वाली नहीं!",
+      "en": "Now the twist! Showers like this usually come from comets. Not this one!",
+      "visual": "An icy comet sweeps past; a big 'no' lands on it",
+      "sfx": [
+        "boom",
+        "shimmer@0.3",
+        "impact@0.82"
+      ],
+      "words": [
+        {
+          "t": "धूमकेतु?",
+          "at": 0.45
+        },
+        {
+          "t": "नहीं!",
+          "at": 0.84
+        }
+      ],
+      "twist": true,
+      "start": 22.256,
+      "dur": 5.016
+    },
+    {
+      "hi": "ये कंकड़ करीब पाँच किलोमीटर चौड़े चट्टानी एस्टेरॉइड, फ़ेथॉन का मलबा हैं!",
+      "en": "These pebbles are debris from Phaethon, a rocky asteroid about five kilometres wide!",
+      "visual": "The asteroid turns in space shedding chunks; then it hangs over a night city to show its size",
+      "sfx": [
+        "boom",
+        "whoosh@0.5"
+      ],
+      "words": [
+        {
+          "t": "फेथॉन!",
+          "at": 0.62
+        }
+      ],
+      "start": 27.593,
+      "dur": 5.033
+    },
+    {
+      "hi": "वो सूरज के इतना पास जाता है कि उसकी सतह साढ़े सात सौ डिग्री तक तप जाती है!",
+      "en": "It dives so close to the Sun that its surface bakes at 750 degrees Celsius!",
+      "visual": "The asteroid swings past a huge Sun, its facing side turning molten as a temperature climbs",
+      "sfx": [
+        "whoosh",
+        "sizzle@0.45",
+        "riser@0.9"
+      ],
+      "words": [],
+      "start": 32.945,
+      "dur": 5.602
+    },
+    {
+      "hi": "पर उससे इतना मलबा निकला कैसे? ये आज भी रहस्य है।",
+      "en": "But how did it shed all that debris? That's still a mystery.",
+      "visual": "A glittering debris ring around the Sun, then the asteroid in silhouette with a question mark",
+      "sfx": [
+        "whoosh",
+        "heartbeat@0.55"
+      ],
+      "words": [
+        {
+          "t": "रहस्य!",
+          "at": 0.7
+        }
+      ],
+      "start": 38.868,
+      "dur": 3.675
+    },
+    {
+      "hi": "अगली बार तारा टूटे तो विश ज़रूर माँगना, कंकड़ बुरा नहीं मानेगा!",
+      "en": "Next time a star falls, do make your wish. The pebble won't mind!",
+      "visual": "Back on the terrace: Chiku wishes with eyes shut, a meteor passes, then grins at the camera",
+      "sfx": [
+        "shimmer",
+        "whoosh@0.35",
+        "pop@0.75"
+      ],
+      "words": [
+        {
+          "t": "विश माँगो!",
+          "at": 0.3
+        }
+      ],
+      "start": 42.683,
+      "dur": 4.452
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 2.118,
+      "text": "That falling star? It isn't a\nstar at all!"
+    },
+    {
+      "start": 2.438,
+      "end": 4.453,
+      "text": "It's usually a crumb as small"
+    },
+    {
+      "start": 4.453,
+      "end": 6.606,
+      "text": "as a grain of sand or a\npebble!"
+    },
+    {
+      "start": 6.925,
+      "end": 9.187,
+      "text": "Pebbles from December's\nGeminid"
+    },
+    {
+      "start": 9.187,
+      "end": 10.866,
+      "text": "shower come in so fast,"
+    },
+    {
+      "start": 10.866,
+      "end": 13.785,
+      "text": "they'd do Delhi to Agra in\nfive seconds!"
+    },
+    {
+      "start": 14.105,
+      "end": 18.704,
+      "text": "It hits the air so hard that\nit turns into glowing vapour!"
+    },
+    {
+      "start": 19.024,
+      "end": 21.936,
+      "text": "And many times higher than\nEverest, it's game over!"
+    },
+    {
+      "start": 22.256,
+      "end": 24.517,
+      "text": "Now the twist! Showers like\nthis"
+    },
+    {
+      "start": 24.517,
+      "end": 27.272,
+      "text": "usually come from comets. Not\nthis one!"
+    },
+    {
+      "start": 27.593,
+      "end": 29.958,
+      "text": "These pebbles are debris from\nPhaethon,"
+    },
+    {
+      "start": 29.958,
+      "end": 32.626,
+      "text": "a rocky asteroid about five\nkilometres wide!"
+    },
+    {
+      "start": 32.945,
+      "end": 36.352,
+      "text": "It dives so close to the Sun\nthat its surface"
+    },
+    {
+      "start": 36.352,
+      "end": 38.547,
+      "text": "bakes at 750 degrees Celsius!"
+    },
+    {
+      "start": 38.868,
+      "end": 41.11,
+      "text": "But how did it shed all that\ndebris?"
+    },
+    {
+      "start": 41.11,
+      "end": 42.543,
+      "text": "That's still a mystery."
+    },
+    {
+      "start": 42.683,
+      "end": 44.283,
+      "text": "Next time a star falls,"
+    },
+    {
+      "start": 44.283,
+      "end": 47.135,
+      "text": "do make your wish. The pebble\nwon't mind!"
+    }
+  ]
+}

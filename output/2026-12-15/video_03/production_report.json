@@ -1,0 +1,170 @@
+{
+  "slug": "pressure-cooker-whistle",
+  "status": "in_progress",
+  "automatic": {
+    "files_present": {
+      "pass": true,
+      "detail": "all deliverables present"
+    },
+    "hi_resolution_9x16": {
+      "pass": true,
+      "detail": "1080x1920"
+    },
+    "hi_codecs": {
+      "pass": true,
+      "detail": "h264/aac/yuv420p 24fps"
+    },
+    "hi_duration": {
+      "pass": true,
+      "detail": "44.7s"
+    },
+    "hi_no_black_frames": {
+      "pass": true,
+      "detail": 0
+    },
+    "hi_no_frozen_video": {
+      "pass": true,
+      "detail": "longest still 0.46s"
+    },
+    "hi_audio_level": {
+      "pass": true,
+      "detail": {
+        "lufs": -14.6,
+        "true_peak_db": -4.2,
+        "silences": 0
+      }
+    },
+    "hi_subtitles": {
+      "pass": true,
+      "detail": "53 cues"
+    },
+    "hi_narration_intelligible": {
+      "pass": true,
+      "detail": {
+        "similarity": 0.875,
+        "weakest_line": 5,
+        "weakest": 0.734,
+        "heard": "क्या तुमे पता है कुकर सीटी क्यु मारता है? बहाप और एक छोते से वजन की लगाए पूले बर्तन में पानी सो दिगरी से उपर नहीं जाता बाखिय आंच भाब बनकर उर्जाती है अब दखन बन्द करो, भाप फस जाती है, प्रेशर बन्ता है, और पानियोर नहीं पाता। तब पानी करीब एक सो भीस टिगरी तक गर्म होता है और दाल आदे वक्त में कल जाती है पर प्रेशर बरता ही रहा तो खत्रा है इसलिये वेंट पर एक वजन रख़ा है दब भाब का दख का वजन से बहरी परता है, वजन उट़ता है, भाब भाध और बस्तिहे सीटी. वेंट बन्द हो जाए, तो सेफ्टी प्लग खुल कर भाप निकाल देता है फिर गेस बन्द, नया प्लग तु अगली सीटी पर समझना कुकर बुला नहीं रहा, अपना प्रेश़ संभाल रहा है."
+      }
+    },
+    "hi_metadata_limits": {
+      "pass": true,
+      "detail": "title/hashtag limits, distinct per platform"
+    },
+    "en_resolution_9x16": {
+      "pass": true,
+      "detail": "1080x1920"
+    },
+    "en_codecs": {
+      "pass": true,
+      "detail": "h264/aac/yuv420p 24fps"
+    },
+    "en_duration": {
+      "pass": true,
+      "detail": "44.7s"
+    },
+    "en_no_black_frames": {
+      "pass": true,
+      "detail": 0
+    },
+    "en_no_frozen_video": {
+      "pass": true,
+      "detail": "longest still 0.46s"
+    },
+    "en_audio_level": {
+      "pass": true,
+      "detail": {
+        "lufs": -14.8,
+        "true_peak_db": -4.3,
+        "silences": 0
+      }
+    },
+    "en_subtitles": {
+      "pass": true,
+      "detail": "54 cues"
+    },
+    "en_narration_intelligible": {
+      "pass": true,
+      "detail": {
+        "similarity": 0.961,
+        "weakest_line": 3,
+        "weakest": 0.806,
+        "heard": "Why does a pressure cooker whistle a fight between steam and a tiny weight? In an open pot, water can't pass 100 degrees, the extra heat just floats off as steam. Now lock the lid. The steam is trapped, pressure builds, and the water can't escape. So it climbs to about 120 degrees, and your dow cooks in half the time. The pressure can't climb forever, so a weight sits on the vent. When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and there's your whistle. If the vent clogs, a safety plug gives way, then stove off, clear the vent, fit a new plug. So next time it whistles it isn't calling you, it's keeping its pressure in check."
+      }
+    },
+    "en_metadata_limits": {
+      "pass": true,
+      "detail": "title/hashtag limits, distinct per platform"
+    },
+    "render_is_current": {
+      "pass": true,
+      "detail": "rendered from this video.json, scene and code"
+    },
+    "picture_keeps_moving": {
+      "pass": true,
+      "detail": "held stretches (s): []"
+    },
+    "sources": {
+      "pass": true,
+      "detail": "2 different pages for 5 claims"
+    }
+  },
+  "review": {
+    "facts": {
+      "pass": true,
+      "note": "An independent critic checked claims against the Wikipedia article; its one language-as-fact error (water 'boils later') and the exaggerated lift are fixed. Hawkins' safety page read for release devices and valve replacement. No source was read for the word 'whistle' itself. Reworded lines were not re-checked by a second agent."
+    },
+    "originality": {
+      "pass": true,
+      "note": "Scene, sounds and script written for this video; no reference composition or script copied."
+    },
+    "hook_and_story": {
+      "pass": false,
+      "note": "Critic cut 2: hook 6, pacing 6.5, script 7. It is a question now, but the answer comes in the same 4.9 s line, so nothing is left open. Hard cut at 4.9 s fixed the one-framing stretch; 5-11 s is still a slow drift."
+    },
+    "hindi_language": {
+      "pass": true,
+      "note": "Colloquial rewrite for the new hook script. Voice is Piper Pratham, chosen by the user from samples. Pronunciation not checked by ear."
+    },
+    "english_language": {
+      "pass": true,
+      "note": "Critic's wording faults fixed; speech-to-text 0.96. Voice not checked by ear."
+    },
+    "translation": {
+      "pass": true,
+      "note": "Line-by-line meaning matches."
+    },
+    "visual_quality": {
+      "pass": false,
+      "note": "Critic cut 2: visuals 6.5, subject 6, motion 6. Still no kitchen, steam is soft spheres, cut weight is flat grey; flames were capsules and are now cones (author's check on stills only, not re-scored)."
+    },
+    "scene_consistency": {
+      "pass": true,
+      "note": "The blown plug is now followed by flame off, cleared vent and a new plug; checked on stills by the author, not by a fresh reviewer."
+    },
+    "metadata_accuracy": {
+      "pass": true,
+      "note": "Matches the script; platforms distinct."
+    }
+  },
+  "not_verified": [
+    "listening to narration, whistle and effects",
+    "watching at full speed on a phone",
+    "independent re-score after the lid-timing, readout and flame fixes",
+    "Hindi MP4 and Hindi thumbnail were not opened by the critic"
+  ],
+  "files": {
+    "hi": {
+      "youtube": "output/2026-12-15/video_03/final/2026-12-15_v03_pressure-cooker-whistle_hi_youtube.mp4",
+      "instagram": "output/2026-12-15/video_03/final/2026-12-15_v03_pressure-cooker-whistle_hi_instagram.mp4",
+      "thumbnail": "output/2026-12-15/video_03/final/2026-12-15_v03_pressure-cooker-whistle_hi_thumbnail.png",
+      "srt": "output/2026-12-15/video_03/subtitles/2026-12-15_v03_pressure-cooker-whistle.hi.srt"
+    },
+    "en": {
+      "youtube": "output/2026-12-15/video_03/final/2026-12-15_v03_pressure-cooker-whistle_en_youtube.mp4",
+      "instagram": "output/2026-12-15/video_03/final/2026-12-15_v03_pressure-cooker-whistle_en_instagram.mp4",
+      "thumbnail": "output/2026-12-15/video_03/final/2026-12-15_v03_pressure-cooker-whistle_en_thumbnail.png",
+      "srt": "output/2026-12-15/video_03/subtitles/2026-12-15_v03_pressure-cooker-whistle.en.srt"
+    }
+  }
+}

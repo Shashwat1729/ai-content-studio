@@ -1,0 +1,43 @@
+{
+  "facts": {
+    "pass": true,
+    "note": "Independent script reviewer checked cut 2 wording; median and ulnar territory from StatPearls; sweat-pore mechanism and grip benefit worded as unsettled. Lines changed after that review were not re-reviewed by a second agent."
+  },
+  "originality": {
+    "pass": true,
+    "note": "Scene, sound and script written for this video; MakeHuman CC0 body. No reference composition or script copied."
+  },
+  "hook_and_story": {
+    "pass": false,
+    "note": "Critic on cut 3: hook 6, pacing 5. Wrinkle, rewind, re-wrinkle breaks the single process; the grip idea is told and not shown."
+  },
+  "hindi_language": {
+    "pass": true,
+    "note": "Text reviewed; natural spoken Hindi after fixes. Critic still calls the salt-balance line textbook. Voice not checked by ear."
+  },
+  "english_language": {
+    "pass": true,
+    "note": "Text reviewed; speech-to-text read it back exactly. Voice not checked by ear."
+  },
+  "translation": {
+    "pass": true,
+    "note": "Line-by-line meaning matches."
+  },
+  "visual_quality": {
+    "pass": false,
+    "note": "Critic on cut 3: visuals 5, subject 5, thumbnail 3 (thumbnail and water drops changed since; not re-scored). Nerves read as a wiring diagram, no fingertip cross-section, the hand never acts."
+  },
+  "scene_consistency": {
+    "pass": true,
+    "note": "The proof shot contradiction found on cut 3 is fixed (second nerve stays live, all five fingers in frame); checked on stills by the author, not by a fresh reviewer."
+  },
+  "metadata_accuracy": {
+    "pass": true,
+    "note": "Titles and descriptions match the script; grip stated as debated; platforms distinct."
+  },
+  "not_verified": [
+    "listening to narration, music and effects",
+    "watching at full speed on a phone",
+    "independent re-score of the final cut after the proof-shot and thumbnail changes"
+  ]
+}

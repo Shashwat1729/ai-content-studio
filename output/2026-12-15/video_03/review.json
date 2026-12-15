@@ -1,0 +1,44 @@
+{
+  "facts": {
+    "pass": true,
+    "note": "An independent critic checked claims against the Wikipedia article; its one language-as-fact error (water 'boils later') and the exaggerated lift are fixed. Hawkins' safety page read for release devices and valve replacement. No source was read for the word 'whistle' itself. Reworded lines were not re-checked by a second agent."
+  },
+  "originality": {
+    "pass": true,
+    "note": "Scene, sounds and script written for this video; no reference composition or script copied."
+  },
+  "hook_and_story": {
+    "pass": false,
+    "note": "Critic cut 2: hook 6, pacing 6.5, script 7. It is a question now, but the answer comes in the same 4.9 s line, so nothing is left open. Hard cut at 4.9 s fixed the one-framing stretch; 5-11 s is still a slow drift."
+  },
+  "hindi_language": {
+    "pass": true,
+    "note": "Colloquial rewrite for the new hook script. Voice is Piper Pratham, chosen by the user from samples. Pronunciation not checked by ear."
+  },
+  "english_language": {
+    "pass": true,
+    "note": "Critic's wording faults fixed; speech-to-text 0.96. Voice not checked by ear."
+  },
+  "translation": {
+    "pass": true,
+    "note": "Line-by-line meaning matches."
+  },
+  "visual_quality": {
+    "pass": false,
+    "note": "Critic cut 2: visuals 6.5, subject 6, motion 6. Still no kitchen, steam is soft spheres, cut weight is flat grey; flames were capsules and are now cones (author's check on stills only, not re-scored)."
+  },
+  "scene_consistency": {
+    "pass": true,
+    "note": "The blown plug is now followed by flame off, cleared vent and a new plug; checked on stills by the author, not by a fresh reviewer."
+  },
+  "metadata_accuracy": {
+    "pass": true,
+    "note": "Matches the script; platforms distinct."
+  },
+  "not_verified": [
+    "listening to narration, whistle and effects",
+    "watching at full speed on a phone",
+    "independent re-score after the lid-timing, readout and flame fixes",
+    "Hindi MP4 and Hindi thumbnail were not opened by the critic"
+  ]
+}

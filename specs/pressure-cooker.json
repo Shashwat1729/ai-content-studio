@@ -1,0 +1,204 @@
+{
+  "slug": "pressure-cooker-whistle",
+  "meta": {
+    "topic": "Why a pressure cooker whistles",
+    "main_subject": "Stovetop pressure cooker",
+    "subtopic": "steam pressure, vent weight, safety plug",
+    "category": "everyday mechanism",
+    "premise": "Trapped steam raises pressure and boiling point; the whistle is steam lifting a weight off the vent",
+    "angle": "One cooker, cut open: why water can't pass 100 C in an open pot, how a sealed lid changes that, what the weight and safety plug are for",
+    "hook": "A pressure cooker's whistle is a fight between steam and a tiny weight"
+  },
+  "lines": [
+    {
+      "hi": "क्या तुम्हें पता है कुकर सीटी क्यों मारता है? भाप और एक छोटे से वज़न की लड़ाई!",
+      "en": "Why does a pressure cooker whistle? A fight between steam and a tiny weight!",
+      "visual": "Close on the vent weight as steam kicks it and it rattles",
+      "sfx": [
+        "whistle@0.5",
+        "impact@0.55"
+      ]
+    },
+    {
+      "hi": "खुले बर्तन में पानी सौ डिग्री से ऊपर नहीं जाता। बाक़ी आँच भाप बनकर उड़ जाती है।",
+      "en": "In an open pot, water can't pass a hundred degrees. The extra heat just floats off as steam.",
+      "visual": "Cut to the pot opened up: boiling water, a thick plume rising away, the reading stuck at 100",
+      "sfx": [
+        "whoosh",
+        "sizzle@0.1"
+      ]
+    },
+    {
+      "hi": "अब ढक्कन बंद करो। भाप फँस जाती है, प्रेशर बनता है, और पानी उड़ नहीं पाता।",
+      "en": "Now lock the lid. The steam is trapped, pressure builds, and the water can't escape.",
+      "visual": "The lid lowers and locks; steam crowds in and the pressure bar fills",
+      "sfx": [
+        "impact@0.4",
+        "riser@1"
+      ]
+    },
+    {
+      "hi": "तब पानी करीब एक सौ बीस डिग्री तक गर्म होता है, और दाल आधे वक़्त में गल जाती है!",
+      "en": "So it climbs to about a hundred and twenty degrees, and your dal cooks in half the time!",
+      "visual": "The reading climbs from 100 to 120, then we push in on the dal as it swells",
+      "sfx": [
+        "heartbeat@0.15",
+        "heartbeat@0.5",
+        "shimmer@0.75"
+      ]
+    },
+    {
+      "hi": "पर प्रेशर बढ़ता ही रहा तो ख़तरा है। इसलिए वेंट पर एक वज़न रखा है।",
+      "en": "But pressure can't climb forever. So a weight sits on the vent.",
+      "visual": "Up the cut-open vent: steam pressing against the seated weight",
+      "sfx": [
+        "whoosh",
+        "tick@0.5"
+      ]
+    },
+    {
+      "hi": "जब भाप का धक्का वज़न से भारी पड़ता है, वज़न उठता है, भाप बाहर, और बजती है सीटी!",
+      "en": "When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and there's your whistle!",
+      "visual": "The weight lifts a little and rattles; a tight jet of steam escapes under it",
+      "sfx": [
+        "riser@0.4",
+        "whistle@0.55",
+        "clink@0.95"
+      ]
+    },
+    {
+      "hi": "वेंट बंद हो जाए, तो सेफ़्टी प्लग खुलकर भाप निकाल देता है। फिर गैस बंद, नया प्लग।",
+      "en": "If the vent clogs, a safety plug gives way. Then stove off, clear the vent, fit a new plug.",
+      "visual": "Dal skin clogs the vent; the plug blows; flame off, vent cleared, new plug fitted",
+      "sfx": [
+        "tick@0.15",
+        "riser@0.4",
+        "boom@0.45"
+      ]
+    },
+    {
+      "hi": "तो अगली सीटी पर समझना, कुकर बुला नहीं रहा, अपना प्रेशर संभाल रहा है।",
+      "en": "So next time it whistles, it isn't calling you. It's keeping its pressure in check.",
+      "visual": "Pull back to the whole cooker, then in to the weight as it rattles again, looping to the start",
+      "sfx": [
+        "whoosh",
+        "whistle@0.6"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "At 1 bar above atmospheric pressure water boils at about 121 C and food takes roughly a quarter to a half as long",
+      "url": "https://en.wikipedia.org/wiki/Pressure_cooker"
+    },
+    {
+      "claim": "In weight-valve cookers the vent weight is lifted by steam pressure and lets the excess escape",
+      "url": "https://en.wikipedia.org/wiki/Pressure_cooker"
+    },
+    {
+      "claim": "A backup release, such as a low melting point alloy plug or a grommet that blows out, acts if the steam path is blocked",
+      "url": "https://en.wikipedia.org/wiki/Pressure_cooker"
+    },
+    {
+      "claim": "In an open vessel extra heat vaporises water and the temperature stays at the boiling point, 100 C at standard pressure",
+      "url": "https://en.wikipedia.org/wiki/Pressure_cooker"
+    },
+    {
+      "claim": "The vent tube, vent weight and safety valve are the pressure release devices and must be clear; a fused safety valve must be replaced",
+      "url": "https://www.hawkinscookers.com/1.3.pc_safeguards.html"
+    }
+  ],
+  "youtube": {
+    "hi": {
+      "title": "कुकर सीटी क्यों मारता है? 🍲",
+      "description": "कुकर सीटी क्यों मारता है? ढक्कन बंद होते ही भाप फँसती है, प्रेशर बनता है और पानी सौ डिग्री से ऊपर गर्म होता है। सीटी तब बजती है जब भाप वेंट पर रखे वज़न को उठा देती है।",
+      "hashtags": [
+        "#Shorts",
+        "#विज्ञान",
+        "#PressureCooker",
+        "#रसोई"
+      ],
+      "tags": [
+        "pressure cooker whistle",
+        "प्रेशर कुकर कैसे काम करता है",
+        "कुकर की सीटी",
+        "kitchen science hindi"
+      ],
+      "keywords": [
+        "प्रेशर कुकर",
+        "कुकर की सीटी",
+        "रसोई का विज्ञान"
+      ],
+      "pinned_comment": "तुम्हारे घर में दाल कितनी सीटी में बनती है?"
+    },
+    "en": {
+      "title": "Why does a pressure cooker whistle? 🍲",
+      "description": "Why does a pressure cooker whistle? A sealed lid traps steam, pressure builds and water gets hotter than a hundred degrees. The whistle is steam lifting the weight on the vent.",
+      "hashtags": [
+        "#Shorts",
+        "#Science",
+        "#PressureCooker",
+        "#HowItWorks"
+      ],
+      "tags": [
+        "pressure cooker whistle",
+        "how pressure cookers work",
+        "kitchen science"
+      ],
+      "keywords": [
+        "pressure cooker",
+        "whistle",
+        "kitchen science"
+      ],
+      "pinned_comment": "How many whistles does your dal take?"
+    }
+  },
+  "instagram": {
+    "hi": {
+      "caption": "हर सीटी के पीछे भाप का ज़ोर 🍲 अंदर पानी सौ डिग्री से भी ज़्यादा गर्म होता है।",
+      "cta": "उसे भेजो जो सीटी गिनना भूल जाता है।",
+      "hashtags": [
+        "#रसोई",
+        "#विज्ञान",
+        "#pressurecooker",
+        "#indiankitchen",
+        "#reels"
+      ],
+      "keywords": [
+        "कुकर",
+        "रसोई विज्ञान"
+      ]
+    },
+    "en": {
+      "caption": "Cut a pressure cooker open and the whistle makes sense 🍲 Steam has to lift a weight to get out.",
+      "cta": "Send this to whoever loses count of the whistles.",
+      "hashtags": [
+        "#kitchenscience",
+        "#howitworks",
+        "#pressurecooker",
+        "#indiankitchen",
+        "#reels"
+      ],
+      "keywords": [
+        "pressure cooker",
+        "kitchen science"
+      ]
+    }
+  },
+  "thumbnail": {
+    "t": 0.45,
+    "hi": "सीटी क्यों?",
+    "en": "WHY WHISTLE?",
+    "y": 1430
+  },
+  "voice": {
+    "hi": {
+      "name": "piper:hi_IN-pratham-medium",
+      "speed": 1.0
+    },
+    "en": {
+      "name": "am_michael",
+      "speed": 1.0
+    }
+  }
+}

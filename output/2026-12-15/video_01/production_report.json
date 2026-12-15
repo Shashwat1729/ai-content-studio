@@ -1,0 +1,98 @@
+{
+  "slug": "geminids-pebble-asteroid",
+  "status": "in_progress",
+  "automatic": {
+    "files_present": {
+      "pass": true,
+      "detail": "all deliverables present"
+    },
+    "resolution_9x16": {
+      "pass": true,
+      "detail": "1080x1920"
+    },
+    "codecs": {
+      "pass": true,
+      "detail": "h264/aac/yuv420p 30fps"
+    },
+    "duration": {
+      "pass": true,
+      "detail": "44.8s"
+    },
+    "no_black_frames": {
+      "pass": true,
+      "detail": 0
+    },
+    "no_frozen_video": {
+      "pass": true,
+      "detail": "longest still 0.43s"
+    },
+    "audio_level": {
+      "pass": true,
+      "detail": {
+        "lufs": -14.6,
+        "true_peak_db": -4.1,
+        "silences": 0
+      }
+    },
+    "subtitles": {
+      "pass": true,
+      "detail": "18 cues"
+    },
+    "narration_intelligible": {
+      "pass": true,
+      "detail": {
+        "similarity": 0.866,
+        "heard": "ये तुट्ता तारा तारा है ही नहीं ये तो अक्सर रेथ के दाने या कंकर जितना नना तुक्रा होता है तो हमारी हवा में गूस्ता है दिल्ली से आग्रा पांच सेकंड वाली रफ्तार से हवा से एकनी जोर्दार तक्कर कि ये भाप बनकर जल उट्ता है अर एव्रेस से भी कई गुना उपर खेल खत्मा अप सुनो ट्रिस्त आसी उलका बारेश अक्सर दूम केतू से आती है पर ये वाली नहीं इस्सम्वर के ये कंकर पाच किलो मीटर के पक्यी ले इस्टे रोयर प्फे� than का मल्बा है उसुरज के इतना पास जाता है, कि सारहे साथ सो दिगरी पर तपने लगता है. और उसे इतना मलबा निकला कैसे, ये आज भी रहासय है. अगली बार तारा तूटे तो विष जरूर मांगना कंकर बुरा नहीं मानेगा."
+      }
+    },
+    "metadata_limits": {
+      "pass": true,
+      "detail": "title/hashtag limits, distinct per platform"
+    },
+    "sources": {
+      "pass": true,
+      "detail": "7 sources"
+    }
+  },
+  "review": {
+    "facts": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "originality": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "hook_and_story": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "hindi_language": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "translation": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "visual_quality": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "scene_consistency": {
+      "pass": false,
+      "note": "not reviewed"
+    },
+    "metadata_accuracy": {
+      "pass": false,
+      "note": "not reviewed"
+    }
+  },
+  "not_verified": [],
+  "files": {
+    "youtube": "output/2026-12-15/video_01/final/2026-12-15_v01_geminids-pebble-asteroid_youtube.mp4",
+    "instagram": "output/2026-12-15/video_01/final/2026-12-15_v01_geminids-pebble-asteroid_instagram.mp4",
+    "thumbnail": "output/2026-12-15/video_01/final/2026-12-15_v01_geminids-pebble-asteroid_thumbnail.png",
+    "srt": "output/2026-12-15/video_01/subtitles/2026-12-15_v01_geminids-pebble-asteroid.en.srt"
+  }
+}

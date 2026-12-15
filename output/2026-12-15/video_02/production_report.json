@@ -1,0 +1,169 @@
+{
+  "slug": "finger-wrinkles-nerves",
+  "status": "in_progress",
+  "automatic": {
+    "files_present": {
+      "pass": true,
+      "detail": "all deliverables present"
+    },
+    "hi_resolution_9x16": {
+      "pass": true,
+      "detail": "1080x1920"
+    },
+    "hi_codecs": {
+      "pass": true,
+      "detail": "h264/aac/yuv420p 24fps"
+    },
+    "hi_duration": {
+      "pass": true,
+      "detail": "33.6s"
+    },
+    "hi_no_black_frames": {
+      "pass": true,
+      "detail": 0
+    },
+    "hi_no_frozen_video": {
+      "pass": true,
+      "detail": "longest still 0.21s"
+    },
+    "hi_audio_level": {
+      "pass": true,
+      "detail": {
+        "lufs": -14.6,
+        "true_peak_db": -3.8,
+        "silences": 0
+      }
+    },
+    "hi_subtitles": {
+      "pass": true,
+      "detail": "41 cues"
+    },
+    "hi_narration_intelligible": {
+      "pass": true,
+      "detail": {
+        "similarity": 0.883,
+        "weakest_line": 0,
+        "weakest": 0.825,
+        "heard": "कि जुर्या खाल पूलने से नहीं परती तुमहारी नर्वस बनाती है पानी पसीने के चेदो में गुस्ता है और माना जाता है, कि नमक का सन्तुलन भिगरता है नर्व सिक्नल देती हैं और अंदर खून की नल्या सिक्र जाती हैं उंगली का सिरा पिचकता है और उपर की खाल में सिलव्धे परती है तबूथ ठाद की एक हास नर्व खराब हो, तो उसे जुडी उंगल्या चिकनी ही रहती है. और एसा क्यों, शायत गीली चीस पकरने के लिए, इस पर वैग्यानिक अभी भी बहेस कर रहे हैं अग्ली बार उंगलिया से कुडे, तो याद रखना ये पानी नहीं तुमहारी नर्व्स हैं"
+      }
+    },
+    "hi_metadata_limits": {
+      "pass": true,
+      "detail": "title/hashtag limits, distinct per platform"
+    },
+    "en_resolution_9x16": {
+      "pass": true,
+      "detail": "1080x1920"
+    },
+    "en_codecs": {
+      "pass": true,
+      "detail": "h264/aac/yuv420p 24fps"
+    },
+    "en_duration": {
+      "pass": true,
+      "detail": "33.6s"
+    },
+    "en_no_black_frames": {
+      "pass": true,
+      "detail": 0
+    },
+    "en_no_frozen_video": {
+      "pass": true,
+      "detail": "longest still 0.17s"
+    },
+    "en_audio_level": {
+      "pass": true,
+      "detail": {
+        "lufs": -14.9,
+        "true_peak_db": -4.3,
+        "silences": 0
+      }
+    },
+    "en_subtitles": {
+      "pass": true,
+      "detail": "40 cues"
+    },
+    "en_narration_intelligible": {
+      "pass": true,
+      "detail": {
+        "similarity": 1.0,
+        "weakest_line": 0,
+        "weakest": 1.0,
+        "heard": "These wrinkles aren't from swelling. Your own nerves make them. Water seeps into your sweat pores and scientists think, upsets the salt balance. Your nerves fire, and the blood vessels inside squeeze tight. The fingertip shrinks and the skin on top folds into ridges. The proof. Damage one key nerve and the fingers it serves stay smooth. But why, maybe for a better wet grip, scientists are still arguing about it. So next bath, when your fingers crumple, remember that isn't the water, that's you."
+      }
+    },
+    "en_metadata_limits": {
+      "pass": true,
+      "detail": "title/hashtag limits, distinct per platform"
+    },
+    "render_is_current": {
+      "pass": true,
+      "detail": "rendered from this video.json, scene and code"
+    },
+    "picture_keeps_moving": {
+      "pass": true,
+      "detail": "held stretches (s): []"
+    },
+    "sources": {
+      "pass": true,
+      "detail": "5 sources"
+    }
+  },
+  "review": {
+    "facts": {
+      "pass": true,
+      "note": "Independent script reviewer checked cut 2 wording; median and ulnar territory from StatPearls; sweat-pore mechanism and grip benefit worded as unsettled. Lines changed after that review were not re-reviewed by a second agent."
+    },
+    "originality": {
+      "pass": true,
+      "note": "Scene, sound and script written for this video; MakeHuman CC0 body. No reference composition or script copied."
+    },
+    "hook_and_story": {
+      "pass": false,
+      "note": "Critic on cut 3: hook 6, pacing 5. Wrinkle, rewind, re-wrinkle breaks the single process; the grip idea is told and not shown."
+    },
+    "hindi_language": {
+      "pass": true,
+      "note": "Text reviewed; natural spoken Hindi after fixes. Critic still calls the salt-balance line textbook. Voice not checked by ear."
+    },
+    "english_language": {
+      "pass": true,
+      "note": "Text reviewed; speech-to-text read it back exactly. Voice not checked by ear."
+    },
+    "translation": {
+      "pass": true,
+      "note": "Line-by-line meaning matches."
+    },
+    "visual_quality": {
+      "pass": false,
+      "note": "Critic on cut 3: visuals 5, subject 5, thumbnail 3 (thumbnail and water drops changed since; not re-scored). Nerves read as a wiring diagram, no fingertip cross-section, the hand never acts."
+    },
+    "scene_consistency": {
+      "pass": true,
+      "note": "The proof shot contradiction found on cut 3 is fixed (second nerve stays live, all five fingers in frame); checked on stills by the author, not by a fresh reviewer."
+    },
+    "metadata_accuracy": {
+      "pass": true,
+      "note": "Titles and descriptions match the script; grip stated as debated; platforms distinct."
+    }
+  },
+  "not_verified": [
+    "listening to narration, music and effects",
+    "watching at full speed on a phone",
+    "independent re-score of the final cut after the proof-shot and thumbnail changes"
+  ],
+  "files": {
+    "hi": {
+      "youtube": "output/2026-12-15/video_02/final/2026-12-15_v02_finger-wrinkles-nerves_hi_youtube.mp4",
+      "instagram": "output/2026-12-15/video_02/final/2026-12-15_v02_finger-wrinkles-nerves_hi_instagram.mp4",
+      "thumbnail": "output/2026-12-15/video_02/final/2026-12-15_v02_finger-wrinkles-nerves_hi_thumbnail.png",
+      "srt": "output/2026-12-15/video_02/subtitles/2026-12-15_v02_finger-wrinkles-nerves.hi.srt"
+    },
+    "en": {
+      "youtube": "output/2026-12-15/video_02/final/2026-12-15_v02_finger-wrinkles-nerves_en_youtube.mp4",
+      "instagram": "output/2026-12-15/video_02/final/2026-12-15_v02_finger-wrinkles-nerves_en_instagram.mp4",
+      "thumbnail": "output/2026-12-15/video_02/final/2026-12-15_v02_finger-wrinkles-nerves_en_thumbnail.png",
+      "srt": "output/2026-12-15/video_02/subtitles/2026-12-15_v02_finger-wrinkles-nerves.en.srt"
+    }
+  }
+}

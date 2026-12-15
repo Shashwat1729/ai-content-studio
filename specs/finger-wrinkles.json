@@ -1,0 +1,198 @@
+{
+  "slug": "finger-wrinkles-nerves",
+  "meta": {
+    "topic": "Why fingers wrinkle in water",
+    "main_subject": "Water-induced finger wrinkling",
+    "subtopic": "sympathetic nerves and blood vessels",
+    "category": "human body",
+    "premise": "Fingers do not wrinkle because skin soaks up water; nerves narrow blood vessels and the skin folds",
+    "angle": "One continuous look at one hand: wrinkling, inside it, nerve damage, disputed purpose",
+    "hook": "Your nerves make these wrinkles"
+  },
+  "lines": [
+    {
+      "hi": "ये झुर्रियाँ खाल फूलने से नहीं पड़तीं, तुम्हारी नर्व्स बनाती हैं!",
+      "en": "These wrinkles aren't from swelling. Your own nerves make them!",
+      "visual": "Smooth fingertips crumple into ridges",
+      "sfx": [
+        "impact",
+        "shimmer@0.2"
+      ]
+    },
+    {
+      "hi": "पानी पसीने के छेदों में घुसता है, और माना जाता है कि नमक का संतुलन बिगड़ता है।",
+      "en": "Water seeps into your sweat pores and, scientists think, upsets the salt balance.",
+      "visual": "The skin smooths out again; drops land on the pads and soak in",
+      "sfx": [
+        "whoosh",
+        "drip@0.3",
+        "drip@0.45",
+        "drip@0.6",
+        "drip@0.75"
+      ]
+    },
+    {
+      "hi": "नर्व्स सिग्नल देती हैं, और अंदर खून की नलियाँ सिकुड़ जाती हैं।",
+      "en": "Your nerves fire, and the blood vessels inside squeeze tight.",
+      "visual": "The same hand turns glassy: nerve pulses, red vessels narrow",
+      "sfx": [
+        "whoosh",
+        "heartbeat@0.45"
+      ]
+    },
+    {
+      "hi": "उंगली का सिरा पिचकता है, और ऊपर की खाल में सिलवटें पड़ती हैं।",
+      "en": "The fingertip shrinks, and the skin on top folds into ridges.",
+      "visual": "Skin returns; the fingertip shrinks inside its old outline and folds",
+      "sfx": [
+        "boom@0.3"
+      ]
+    },
+    {
+      "hi": "सबूत? हाथ की एक ख़ास नर्व ख़राब हो, तो उससे जुड़ी उंगलियाँ चिकनी ही रहती हैं!",
+      "en": "The proof? Damage one key nerve, and the fingers it serves stay smooth!",
+      "visual": "One of the two hand nerves breaks at the wrist; only the other nerve's fingers wrinkle",
+      "sfx": [
+        "riser@0.1",
+        "impact@0.33",
+        "shimmer@0.65"
+      ]
+    },
+    {
+      "hi": "पर ऐसा क्यों? शायद गीली चीज़ पकड़ने के लिए। इस पर वैज्ञानिक अभी भी बहस कर रहे हैं।",
+      "en": "But why? Maybe for a better wet grip. Scientists are still arguing about it.",
+      "visual": "Close on the ridges; water runs down the grooves and drips off",
+      "sfx": [
+        "whoosh",
+        "drip@0.35",
+        "drip@0.55",
+        "drip@0.75",
+        "drip@0.9"
+      ]
+    },
+    {
+      "hi": "अगली बार उंगलियाँ सिकुड़ें, तो याद रखना, ये पानी नहीं, तुम्हारी नर्व्स हैं।",
+      "en": "So next bath, when your fingers crumple, remember, that isn't the water. That's you.",
+      "visual": "Back to the opening; the fingers smooth out so the video loops",
+      "sfx": [
+        "whoosh"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Wrinkling depends on the sympathetic nervous system; Lewis and Pickering reported it is absent with median nerve palsy; a test with 40 people found no improvement in handling wet objects",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3885627/"
+    },
+    {
+      "claim": "Proposed mechanism: water enters sweat ducts, altered electrolytes trigger vasoconstriction, and volume loss pulls the skin into folds",
+      "url": "https://link.springer.com/article/10.1007/s10286-004-0172-4"
+    },
+    {
+      "claim": "A 2013 experiment (Kareklas, Nettle, Smulders, Biology Letters, doi 10.1098/rsbl.2012.0999) reported faster handling of wet objects with wrinkled fingers",
+      "url": "https://www.nature.com/articles/nature.2013.12175"
+    },
+    {
+      "claim": "The median nerve's sensory supply covers the thumb, index, middle and half of the ring finger",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547683"
+    },
+    {
+      "claim": "The ulnar nerve's sensory branch serves the little finger and the little-finger side of the ring finger",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547683"
+    }
+  ],
+  "youtube": {
+    "hi": {
+      "title": "उंगलियों को नर्व्स सिकोड़ती हैं! 💧",
+      "description": "पानी में देर तक रहने पर उंगलियों की झुर्रियाँ खाल फूलने से नहीं, बल्कि नर्व्स के इशारे से पड़ती हैं। इसका फ़ायदा क्या है, इस पर वैज्ञानिक अभी सहमत नहीं हैं।",
+      "hashtags": [
+        "#Shorts",
+        "#विज्ञान",
+        "#HumanBody",
+        "#Facts"
+      ],
+      "tags": [
+        "finger wrinkles",
+        "उंगलियों में झुर्रियाँ",
+        "why fingers wrinkle hindi",
+        "nervous system",
+        "body facts hindi"
+      ],
+      "keywords": [
+        "उंगलियों में झुर्रियाँ",
+        "पानी में उंगली सिकुड़ना",
+        "मानव शरीर"
+      ],
+      "pinned_comment": "तुम्हारी उंगलियाँ कितनी देर में सिकुड़ती हैं?"
+    },
+    "en": {
+      "title": "Your nerves wrinkle your fingers 💧",
+      "description": "Pruney fingers are not swollen skin. Your nervous system narrows the blood vessels in your fingertips, and the skin folds. Whether the wrinkles help you grip is still debated.",
+      "hashtags": [
+        "#Shorts",
+        "#Science",
+        "#HumanBody",
+        "#Facts"
+      ],
+      "tags": [
+        "finger wrinkles",
+        "human body facts",
+        "why fingers wrinkle"
+      ],
+      "keywords": [
+        "pruney fingers",
+        "wrinkly fingers in water",
+        "human body"
+      ],
+      "pinned_comment": "How long before your fingers go pruney?"
+    }
+  },
+  "instagram": {
+    "hi": {
+      "caption": "पानी में उंगलियों की झुर्रियाँ तुम्हारी नर्व्स बनाती हैं 💧 फ़ायदा है या नहीं, इस पर अभी बहस जारी है।",
+      "cta": "उस दोस्त को भेजो जो घंटों नहाता है।",
+      "hashtags": [
+        "#विज्ञान",
+        "#रोचकतथ्य",
+        "#sciencefacts",
+        "#humanbody",
+        "#reels"
+      ],
+      "keywords": [
+        "विज्ञान",
+        "शरीर के रहस्य"
+      ]
+    },
+    "en": {
+      "caption": "Those pruney fingers? Your nervous system is doing it 💧 Whether it helps your grip is still debated.",
+      "cta": "Send this to the friend who takes hour-long showers.",
+      "hashtags": [
+        "#sciencefacts",
+        "#humanbody",
+        "#didyouknow",
+        "#biology",
+        "#reels"
+      ],
+      "keywords": [
+        "science facts",
+        "body facts"
+      ]
+    }
+  },
+  "thumbnail": {
+    "t": 22.32,
+    "hi": "नर्व्स?!",
+    "en": "NERVES?!",
+    "y": 1430
+  },
+  "voice": {
+    "hi": {
+      "name": "hm_omega",
+      "speed": 1.25
+    },
+    "en": {
+      "name": "am_michael",
+      "speed": 1.05
+    }
+  }
+}

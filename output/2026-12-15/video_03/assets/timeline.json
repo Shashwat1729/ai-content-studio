@@ -1,0 +1,129 @@
+{
+  "duration": 44.666666666666664,
+  "fps": 24,
+  "lines": [
+    {
+      "hi": "क्या तुम्हें पता है कुकर सीटी क्यों मारता है? भाप और एक छोटे से वज़न की लड़ाई!",
+      "en": "Why does a pressure cooker whistle? A fight between steam and a tiny weight!",
+      "visual": "Close on the vent weight as steam kicks it and it rattles",
+      "sfx": [
+        "whistle@0.5",
+        "impact@0.55"
+      ],
+      "start": 0.0,
+      "dur": 4.886,
+      "voiced": {
+        "hi": 4.566,
+        "en": 4.393
+      }
+    },
+    {
+      "hi": "खुले बर्तन में पानी सौ डिग्री से ऊपर नहीं जाता। बाक़ी आँच भाप बनकर उड़ जाती है।",
+      "en": "In an open pot, water can't pass a hundred degrees. The extra heat just floats off as steam.",
+      "visual": "Cut to the pot opened up: boiling water, a thick plume rising away, the reading stuck at 100",
+      "sfx": [
+        "whoosh",
+        "sizzle@0.1"
+      ],
+      "start": 4.886,
+      "dur": 6.406,
+      "voiced": {
+        "hi": 5.324,
+        "en": 6.266
+      }
+    },
+    {
+      "hi": "अब ढक्कन बंद करो। भाप फँस जाती है, प्रेशर बनता है, और पानी उड़ नहीं पाता।",
+      "en": "Now lock the lid. The steam is trapped, pressure builds, and the water can't escape.",
+      "visual": "The lid lowers and locks; steam crowds in and the pressure bar fills",
+      "sfx": [
+        "impact@0.4",
+        "riser@1"
+      ],
+      "start": 11.292,
+      "dur": 5.724,
+      "voiced": {
+        "hi": 5.584,
+        "en": 4.971
+      }
+    },
+    {
+      "hi": "तब पानी करीब एक सौ बीस डिग्री तक गर्म होता है, और दाल आधे वक़्त में गल जाती है!",
+      "en": "So it climbs to about a hundred and twenty degrees, and your dal cooks in half the time!",
+      "visual": "The reading climbs from 100 to 120, then we push in on the dal as it swells",
+      "sfx": [
+        "heartbeat@0.15",
+        "heartbeat@0.5",
+        "shimmer@0.75"
+      ],
+      "start": 17.016,
+      "dur": 5.578,
+      "voiced": {
+        "hi": 5.258,
+        "en": 5.116
+      }
+    },
+    {
+      "hi": "पर प्रेशर बढ़ता ही रहा तो ख़तरा है। इसलिए वेंट पर एक वज़न रखा है।",
+      "en": "But pressure can't climb forever. So a weight sits on the vent.",
+      "visual": "Up the cut-open vent: steam pressing against the seated weight",
+      "sfx": [
+        "whoosh",
+        "tick@0.5"
+      ],
+      "start": 22.594,
+      "dur": 4.533,
+      "voiced": {
+        "hi": 4.393,
+        "en": 3.616
+      }
+    },
+    {
+      "hi": "जब भाप का धक्का वज़न से भारी पड़ता है, वज़न उठता है, भाप बाहर, और बजती है सीटी!",
+      "en": "When the steam pushes harder than the weight, the weight lifts, the steam rushes out, and there's your whistle!",
+      "visual": "The weight lifts a little and rattles; a tight jet of steam escapes under it",
+      "sfx": [
+        "riser@0.4",
+        "whistle@0.55",
+        "clink@0.95"
+      ],
+      "start": 27.127,
+      "dur": 6.409,
+      "voiced": {
+        "hi": 5.473,
+        "en": 6.089
+      }
+    },
+    {
+      "hi": "वेंट बंद हो जाए, तो सेफ़्टी प्लग खुलकर भाप निकाल देता है। फिर गैस बंद, नया प्लग।",
+      "en": "If the vent clogs, a safety plug gives way. Then stove off, clear the vent, fit a new plug.",
+      "visual": "Dal skin clogs the vent; the plug blows; flame off, vent cleared, new plug fitted",
+      "sfx": [
+        "tick@0.15",
+        "riser@0.4",
+        "boom@0.45"
+      ],
+      "start": 33.536,
+      "dur": 6.147,
+      "voiced": {
+        "hi": 5.597,
+        "en": 6.007
+      }
+    },
+    {
+      "hi": "तो अगली सीटी पर समझना, कुकर बुला नहीं रहा, अपना प्रेशर संभाल रहा है।",
+      "en": "So next time it whistles, it isn't calling you. It's keeping its pressure in check.",
+      "visual": "Pull back to the whole cooker, then in to the weight as it rattles again, looping to the start",
+      "sfx": [
+        "whoosh",
+        "whistle@0.6"
+      ],
+      "start": 39.683,
+      "dur": 4.714,
+      "voiced": {
+        "hi": 4.553,
+        "en": 4.574
+      }
+    }
+  ]
+}

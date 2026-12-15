@@ -1,0 +1,116 @@
+{
+  "duration": 33.625,
+  "fps": 24,
+  "lines": [
+    {
+      "hi": "ये झुर्रियाँ खाल फूलने से नहीं पड़तीं, तुम्हारी नर्व्स बनाती हैं!",
+      "en": "These wrinkles aren't from swelling. Your own nerves make them!",
+      "visual": "Smooth fingertips crumple into ridges",
+      "sfx": [
+        "impact",
+        "shimmer@0.2"
+      ],
+      "start": 0.0,
+      "dur": 4.22,
+      "voiced": {
+        "hi": 3.9,
+        "en": 3.347
+      }
+    },
+    {
+      "hi": "पानी पसीने के छेदों में घुसता है, और माना जाता है कि नमक का संतुलन बिगड़ता है।",
+      "en": "Water seeps into your sweat pores and, scientists think, upsets the salt balance.",
+      "visual": "The skin smooths out again; drops land on the pads and soak in",
+      "sfx": [
+        "whoosh",
+        "drip@0.3",
+        "drip@0.45",
+        "drip@0.6",
+        "drip@0.75"
+      ],
+      "start": 4.22,
+      "dur": 5.38,
+      "voiced": {
+        "hi": 5.24,
+        "en": 5.009
+      }
+    },
+    {
+      "hi": "नर्व्स सिग्नल देती हैं, और अंदर खून की नलियाँ सिकुड़ जाती हैं।",
+      "en": "Your nerves fire, and the blood vessels inside squeeze tight.",
+      "visual": "The same hand turns glassy: nerve pulses, red vessels narrow",
+      "sfx": [
+        "whoosh",
+        "heartbeat@0.45"
+      ],
+      "start": 9.6,
+      "dur": 3.838,
+      "voiced": {
+        "hi": 3.698,
+        "en": 3.53
+      }
+    },
+    {
+      "hi": "उंगली का सिरा पिचकता है, और ऊपर की खाल में सिलवटें पड़ती हैं।",
+      "en": "The fingertip shrinks, and the skin on top folds into ridges.",
+      "visual": "Skin returns; the fingertip shrinks inside its old outline and folds",
+      "sfx": [
+        "boom@0.3"
+      ],
+      "start": 13.438,
+      "dur": 4.109,
+      "voiced": {
+        "hi": 3.969,
+        "en": 3.879
+      }
+    },
+    {
+      "hi": "सबूत? हाथ की एक ख़ास नर्व ख़राब हो, तो उससे जुड़ी उंगलियाँ चिकनी ही रहती हैं!",
+      "en": "The proof? Damage one key nerve, and the fingers it serves stay smooth!",
+      "visual": "One of the two hand nerves breaks at the wrist; only the other nerve's fingers wrinkle",
+      "sfx": [
+        "riser@0.1",
+        "impact@0.33",
+        "shimmer@0.65"
+      ],
+      "start": 17.548,
+      "dur": 5.136,
+      "voiced": {
+        "hi": 4.816,
+        "en": 4.34
+      }
+    },
+    {
+      "hi": "पर ऐसा क्यों? शायद गीली चीज़ पकड़ने के लिए। इस पर वैज्ञानिक अभी भी बहस कर रहे हैं।",
+      "en": "But why? Maybe for a better wet grip. Scientists are still arguing about it.",
+      "visual": "Close on the ridges; water runs down the grooves and drips off",
+      "sfx": [
+        "whoosh",
+        "drip@0.35",
+        "drip@0.55",
+        "drip@0.75",
+        "drip@0.9"
+      ],
+      "start": 22.684,
+      "dur": 5.833,
+      "voiced": {
+        "hi": 5.693,
+        "en": 4.875
+      }
+    },
+    {
+      "hi": "अगली बार उंगलियाँ सिकुड़ें, तो याद रखना, ये पानी नहीं, तुम्हारी नर्व्स हैं।",
+      "en": "So next bath, when your fingers crumple, remember, that isn't the water. That's you.",
+      "visual": "Back to the opening; the fingers smooth out so the video loops",
+      "sfx": [
+        "whoosh"
+      ],
+      "start": 28.517,
+      "dur": 4.874,
+      "voiced": {
+        "hi": 4.558,
+        "en": 4.734
+      }
+    }
+  ]
+}
