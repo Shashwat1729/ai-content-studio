@@ -33,3 +33,8 @@
 - Video 3 third/fourth cut: held-open hook, lid on cue, readout reaches 120 with a pop, second angle in 5-11 s.
   Video 2: question hook, 35 s, Piper voice, search-phrase metadata.
 - Repo description and topics set (private).
+
+## 2026-12-23
+- Repository prepared for public release: added MIT `LICENSE`, two worked examples in the README (script excerpt and a real
+  `status`/`search`/`validate` session), licence and third-party terms section (edge-tts is unofficial and optional).
+- Pre-public scan: no email, keys, tokens or local paths in tracked files; no media, models or tools tracked. Tests: 31 pass.

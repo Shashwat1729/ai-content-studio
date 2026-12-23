@@ -10,7 +10,7 @@ the machine: Claude Code is the researcher, writer, animator and reviewer, and o
 (files, database, rendering, audio mixing, validation).
 
 > **Honest status.** The pipeline works end to end and is tested, but the videos it has made so far score about
-> 5-6 out of 10 with independent reviewers, not the 9 it is aiming for. No video is marked *completed* yet. See
+> 6-7 out of 10 with independent reviewers (latest cuts), not the 9 it is aiming for. No video is marked *completed* yet. See
 > [STATE.md](STATE.md) for where things stand and [`.claude/skills/explainer-short/scores.md`](.claude/skills/explainer-short/scores.md)
 > for every score as it was given.
 
@@ -100,6 +100,50 @@ $P pipeline/studio.py search WORD              # find any past video, Hindi or E
 With Claude Code, open the folder and say *"Continue content production"*; [CLAUDE.md](CLAUDE.md) holds the
 operating rules.
 
+## Examples
+
+**1. A script, as the pipeline reads it** (excerpt of `output/2026-12-15/video_03/video.json`, the pressure-cooker Short).
+Every line carries both languages, what is shown and the sound cues; `search_phrase` feeds the title and description checks.
+
+```json
+{
+  "slug": "pressure-cooker-whistle",
+  "search_phrase": {"hi": "कुकर सीटी क्यों मारता है", "en": "why does a pressure cooker whistle"},
+  "voice": {"hi": {"name": "piper:hi_IN-pratham-medium", "speed": 1.0}, "en": {"name": "am_michael", "speed": 1.0}},
+  "lines": [
+    {"hi": "कुकर सीटी क्यों मारता है? इसका असली जवाब, अंदर चल रही एक लड़ाई है!",
+     "en": "Why does a pressure cooker whistle? The real answer is a fight going on inside!",
+     "visual": "Close on the vent weight as steam kicks it and it rattles",
+     "sfx": ["whistle@0.5", "impact@0.55"]}
+  ],
+  "youtube": {"en": {"title": "Why does a pressure cooker whistle? 🍲", "hashtags": ["#Shorts", "#Science", "#PressureCooker", "#HowItWorks"]}}
+}
+```
+
+**2. A session** (real output; the history is searchable in Hindi and English):
+
+```text
+$ studio_kit/.venv/bin/python pipeline/studio.py status
+2026-12-23: 0/3 completed, 3 to go
+  unfinished: 2026-12-15 video_02 finger-wrinkles-nerves [in_progress] output/2026-12-15/video_02
+  unfinished: 2026-12-15 video_03 pressure-cooker-whistle [in_progress] output/2026-12-15/video_03
+
+$ studio_kit/.venv/bin/python pipeline/studio.py search कुकर
+2026-12-15 video_03 [in_progress] Why a pressure cooker whistles :: output/2026-12-15/video_03
+1 match(es)
+
+$ studio_kit/.venv/bin/python pipeline/validate.py output/2026-12-15/video_03   # abridged
+PASS hi_narration_intelligible
+PASS hi_seo
+PASS render_is_current
+PASS picture_keeps_moving
+FAIL visual_quality Critic cut 3: visuals 7, subject 7, motion 6.5 ... still soft-sphere steam, no person in the hook
+in_progress
+```
+
+A video is `completed` only when every automatic check passes and every manual review in `review.json` passes, so the
+example above is correctly *not* completed.
+
 ### Choosing voices
 
 In `video.json`, `voice.hi` and `voice.en` take `{"name": ..., "speed": ...}`:
@@ -153,8 +197,13 @@ rendered media.
 - `scripts/setup.sh` has been run in pieces, not from an empty folder.
 - Only `blender/lib/geometry.py` has unit tests; the rest of `blender/` needs Blender to run.
 
-## Third-party software and data
+## Licence, third-party software and terms
 
-Blender (GPL), MPFB2 (GPL) with MakeHuman system assets (CC0), Kokoro (model and `kokoro-onnx`), Piper and its
-voice models, `edge-tts`, faster-whisper, ffmpeg through `imageio-ffmpeg`. Check each project's own licence
-before redistributing anything. This repository grants no licence to its own code or content; it is private.
+This repository is MIT-licensed (see [LICENSE](LICENSE)): the code, the scripts and the documentation. Rendered videos are
+not in the repository. Downloaded tools keep their own licences, and each project's terms apply to you:
+Blender (GPL), MPFB2 (GPL) with MakeHuman system assets (CC0), Kokoro (Apache-2.0 model and `kokoro-onnx`), Piper and each
+Piper voice model (check the licence of the voice you use), faster-whisper, ffmpeg through `imageio-ffmpeg`.
+`edge-tts` calls Microsoft's online text-to-speech service without an API key; it is not an official API, can change or stop
+working, and its use is subject to Microsoft's terms, so treat it as optional (Kokoro and Piper work offline).
+The reference channel is studied for its *grammar* only; nothing of its scripts, titles, characters or compositions is used.
+Never publish a claim the sources do not support.
